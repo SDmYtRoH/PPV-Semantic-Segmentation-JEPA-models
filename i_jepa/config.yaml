@@ -1,0 +1,12 @@
+paths:
+  data_dir: input
+
+model:
+  loss: 
+    smooth : 0.000001
+    dice_weight: 0.9
+    # bce_weight: 1- dice_weight
+  num_workers: 16
+  name_for_saving: DiceBCE_epoch_777 # model saves best model as 'best_model_loss_{name}'
+  target_image_size: 218
+  number_of_slices_per_measurement: 182

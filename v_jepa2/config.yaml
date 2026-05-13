@@ -1,0 +1,26 @@
+paths:
+  data_dir: data
+  output_dir: checkpoints_v_jepa2
+  unsorted_data_dir : data/filtered_dataset
+  csv_path : data/dataset_splits.csv
+
+model:
+  # name: v_jepa2
+  batch_size: 8
+  num_epochs: 10
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  number_of_workers: 16
+  number_of_slices_per_measurement : 182
+  chunk_size : 64   # Modle v-jepa2 works with 64 frames at a time, so we will process the video in chunks of 64 frames with stride of 16 frames to create overlapping chunks for better learning.
+  stride : 16
+  patch_size : 16
+  img_size : [256, 256]
+  all_classes: ['background', 'tumor']
+  name_for_saving: v_jepa2_segmentation_DiceLoss_BCE  # name used for saving the best model as 'best_{name_for_saving}.pth'
+
+  dice_weight: 0.9
+  bce_weight: 0.1
+
+  model_name_from_hugging_face: facebook/vjepa2-vitl-fpc64-256 
+

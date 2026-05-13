@@ -1,0 +1,17 @@
+name: vjepa
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - torch==2.8.0
+    - torchvision==0.23.0
+    - torchcodec==0.7.0
+    - transformers==4.57.6
+    - accelerate==1.10.1
+    - pillow==11.3.0
+    - albumentations==2.0.8
+    - monai==1.5.2
+    - nibabel==5.3.3
