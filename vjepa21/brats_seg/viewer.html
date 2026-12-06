@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BraTS Prediction Viewer</title>
+<!-- Local viewer for brats_seg/visualize.py output (adapted from vjepa_seg/viewer.html). Open index.html directly (file://); no server, no network. -->
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1d2330; --muted: #667085; --line: #d9dde5;
+    --accent: #2f6fde; --sel: #e8effc; --canvas-bg: #000;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12151b; --panel: #1b1f27; --text: #e6e9ef; --muted: #98a2b3; --line: #2c3340;
+      --accent: #6c9cf0; --sel: #24314a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 -apple-system, system-ui, sans-serif; }
+  .app { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); padding: 12px; overflow-y: auto; max-height: 100vh; }
+  main { padding: 16px; min-width: 0; }
+  h1 { font-size: 16px; margin: 0 0 8px; }
+  h2 { font-size: 13px; margin: 16px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .vid { padding: 6px 8px; border-radius: 6px; cursor: pointer; border: 1px solid transparent; }
+  .vid:hover { border-color: var(--line); }
+  .vid.active { background: var(--sel); border-color: var(--accent); }
+  .vid small { color: var(--muted); display: block; }
+  .views { display: flex; gap: 12px; flex-wrap: wrap; }
+  .view { flex: 1 1 280px; max-width: 480px; }
+  .vt { font-weight: 600; margin-bottom: 4px; }
+  .key { font-weight: 400; font-size: 12px; color: var(--muted); }
+  .key i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 3px 0 6px; vertical-align: middle; }
+  .seg { display: inline-flex; }
+  .seg button { border-radius: 0; }
+  .seg button:first-child { border-radius: 6px 0 0 6px; }
+  .seg button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+  .seg button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cname { cursor: pointer; text-decoration: underline dotted; }
+  .view canvas { width: 100%; aspect-ratio: 1; background: var(--canvas-bg); display: block; border-radius: 4px; image-rendering: pixelated; }
+  .view .cap { color: var(--muted); font-size: 12px; margin-top: 4px; min-height: 1.4em; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+  button, select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  input[type=range] { accent-color: var(--accent); }
+  #seek { flex: 1 1 200px; }
+  #timeline { width: 100%; height: 130px; display: block; background: var(--canvas-bg); border-radius: 4px; cursor: crosshair; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  td { padding: 2px 4px; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
+  .hint { color: var(--muted); font-size: 12px; }
+  @media (max-width: 760px) { .app { grid-template-columns: 1fr; } aside { max-height: 40vh; border-right: 0; border-bottom: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <h1>BraTS FLAIR predictions (test set)</h1>
+    <div class="hint" id="meta"></div>
+    <h2>Scans</h2>
+    <div id="list"></div>
+    <h2>Regions <span class="hint">(Dice: whole scan 3D / this slice)</span></h2>
+    <div class="bar" style="margin:4px 0"><button id="allC">all</button><button id="noneC">none</button>
+      <span class="hint">click a name = show only that region</span></div>
+    <table id="classes"></table>
+  </aside>
+  <main>
+    <div class="views">
+      <div class="view"><div class="vt">Ground truth</div><canvas id="gt" width="384" height="384"></canvas><div class="cap" id="gtcap"></div></div>
+      <div class="view"><div class="vt">Prediction</div><canvas id="pred" width="384" height="384"></canvas><div class="cap" id="predcap"></div></div>
+      <div class="view"><div class="vt">Comparison <span class="key"><i style="background:#22c55e"></i>correct <i style="background:#ef4444"></i>extra (FP) <i style="background:#3b82f6"></i>missed (FN)</span></div><canvas id="cmp" width="384" height="384"></canvas><div class="cap" id="cmpcap"></div></div>
+    </div>
+    <div class="bar">
+      <input type="checkbox" id="onlyAnn" checked hidden>
+      <span class="seg"><button id="modeAnn" class="on" title="only slices where the tumour is in the GT or in the prediction">Tumour slices</button><button id="modeAll" title="every slice of the brain">All slices</button></span>
+      <button id="play">▶ Play</button>
+            <button id="prev" title="previous slice (←)">◀</button>
+      <button id="next" title="next slice (→)">▶</button>
+            <input type="range" id="seek" min="0" max="0" value="0">
+      <span id="fno" class="hint"></span>
+    </div>
+    <div class="bar">
+      <label>speed <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option></select></label>
+      <label>fill opacity <input type="range" id="alpha" min="0" max="1" step="0.05" value="0.4"></label>
+      <input type="checkbox" id="hold" hidden>
+      <label><input type="checkbox" id="gtOnPred"> GT contours on prediction too</label>
+    </div>
+    <canvas id="timeline" width="1200" height="130"></canvas>
+    <div class="hint">Timeline: one row per region, brightness = predicted area on that slice (relative to its largest slice in this scan); white dots = region present in the ground truth. Left = lower slices (towards the feet), right = upper (towards the top of the head). Click to seek. Keys: space, ←/→.</div>
+  </main>
+</div>
+<script src="index.js"></script>
+<script>
+const IDX = window.VIEWER_INDEX;
+const C = IDX.classes, COL = IDX.colors, S = 384, HOLD = 5;
+const enabled = Object.fromEntries(C.map(c => [c, true]));
+let cur = null, data = null, frame = 0, playing = false, timer = null;
+const imgCache = new Map(), maskCache = new Map();
+const $ = id => document.getElementById(id);
+
+$("meta").textContent = `${IDX.videos.length} test scans · model ${IDX.run} · axial slices shown as video frames · radiological view (patient's right on the left, anterior at the top)`;
+
+function buildList() {
+  $("list").innerHTML = "";
+  IDX.videos.forEach(v => {
+    const d = document.createElement("div");
+    d.className = "vid"; d.dataset.id = v.id;
+    d.innerHTML = `<b>${v.id}</b> WT ${fmt(v.dice.WT)} · TC ${fmt(v.dice.TC)} · ET ${fmt(v.dice.ET)}<small>${v.case} · ${v.glioma || "?"} · ${v.n_tumour_slices} tumour slices</small>`;
+    d.onclick = () => loadVideo(v.id);
+    $("list").appendChild(d);
+  });
+}
+function fmt(x) { return x === null || x === undefined ? "–" : x.toFixed(2); }
+
+function buildClasses() {
+  const v = cur;
+  $("classes").innerHTML = "";
+  C.forEach(c => {
+    const tr = document.createElement("tr");
+    const inGt = v && v.gt_classes.includes(c);
+    tr.innerHTML = `<td><input type="checkbox" ${enabled[c] ? "checked" : ""}> <span class="sw" style="background:rgb(${COL[c]})"></span><span class="cname">${c}</span> <span class="hint">${IDX.names[c]}</span>${inGt ? "" : " <span class='hint'>(not in GT)</span>"}</td><td class="num">${v ? fmt(v.dice[c]) : ""}</td><td class="num" id="df-${c}"></td>`;
+    tr.querySelector("input").onchange = e => { enabled[c] = e.target.checked; draw(); };
+    tr.querySelector(".cname").onclick = () => setClasses(x => x === c);
+    $("classes").appendChild(tr);
+  });
+}
+function setClasses(fn) { C.forEach(c => enabled[c] = fn(c)); buildClasses(); draw(); }
+$("allC").onclick = () => setClasses(() => true);
+$("noneC").onclick = () => setClasses(() => false);
+
+function loadVideo(id) {
+  stop();
+  cur = IDX.videos.find(v => v.id === id);
+  document.querySelectorAll(".vid").forEach(d => d.classList.toggle("active", d.dataset.id === id));
+  imgCache.clear(); maskCache.clear();
+  buildClasses();
+  const ready = () => { data = window.VIEWER_DATA[id]; $("seek").max = data.frames.length - 1;
+    frame = data.focus.length ? data.focus[Math.floor(data.focus.length / 2)] : Math.floor(data.frames.length / 2); drawTimeline(); draw(); };
+  if (window.VIEWER_DATA && window.VIEWER_DATA[id]) return ready();
+  const s = document.createElement("script");
+  s.src = `videos/${id}.js`; s.onload = ready;
+  document.body.appendChild(s);
+}
+
+function getImage(cache, key, src) {
+  if (cache.has(key)) return cache.get(key);
+  const p = new Promise(res => { const im = new Image(); im.onload = () => res(im); im.src = src; });
+  cache.set(key, p);
+  if (cache.size > 400) cache.delete(cache.keys().next().value);
+  return p;
+}
+async function getMask(i) {
+  const key = "m" + i;
+  if (maskCache.has(key) && maskCache.get(key).data) return maskCache.get(key);
+  const im = await getImage(imgCache, key, "data:image/png;base64," + data.masks[i]);
+  const cv = document.createElement("canvas"); cv.width = S; cv.height = S;
+  const ctx = cv.getContext("2d"); ctx.drawImage(im, 0, 0);
+  const px = ctx.getImageData(0, 0, S, S).data;
+  const pred = new Uint16Array(S * S), gt = new Uint16Array(S * S);
+  for (let p = 0, q = 0; p < S * S; p++, q += 4) {
+    pred[p] = px[q] | ((px[q + 2] & 1) << 8);
+    gt[p] = px[q + 1] | (((px[q + 2] >> 1) & 1) << 8);
+  }
+  const m = { data: true, pred, gt };
+  maskCache.set(key, m);
+  if (maskCache.size > 300) maskCache.delete(maskCache.keys().next().value);
+  return m;
+}
+
+function nearestAnnotated(i) {
+  let best = null;
+  for (const a of data.focus) if (best === null || Math.abs(a - i) < Math.abs(best - i)) best = a;
+  return best;
+}
+
+// draw enabled classes of a bit mask: fill (alpha) and/or contour
+function overlay(ctx, bits, fillAlpha, contour) {
+  const out = ctx.getImageData(0, 0, S, S), o = out.data;
+  C.forEach((c, k) => {
+    if (!enabled[c]) return;
+    const [r, g, b] = COL[c], bit = 1 << k;
+    for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+      const p = y * S + x;
+      if (!(bits[p] & bit)) continue;
+      const edge = x === 0 || y === 0 || x === S - 1 || y === S - 1 ||
+        !(bits[p - 1] & bit) || !(bits[p + 1] & bit) || !(bits[p - S] & bit) || !(bits[p + S] & bit);
+      const a = edge && contour ? 1 : fillAlpha;
+      if (a === 0) continue;
+      const q = p * 4;
+      o[q] = o[q] * (1 - a) + r * a; o[q + 1] = o[q + 1] * (1 - a) + g * a; o[q + 2] = o[q + 2] * (1 - a) + b * a;
+    }
+  });
+  ctx.putImageData(out, 0, 0);
+}
+
+let drawToken = 0;
+async function draw() {
+  if (!data) return;
+  const i = frame, token = ++drawToken;
+  const im = await getImage(imgCache, "f" + i, "data:image/jpeg;base64," + data.frames[i]);
+  const m = await getMask(i);
+  let gtFrame = data.annotated.includes(i) ? i : null;
+  if (gtFrame === null && $("hold").checked) {
+    const a = nearestAnnotated(i);
+    if (a !== null && Math.abs(a - i) <= HOLD) gtFrame = a;
+  }
+  const g = gtFrame === null ? null : (gtFrame === i ? m : await getMask(gtFrame));
+  if (token !== drawToken) return;
+  const alpha = parseFloat($("alpha").value);
+
+  const exact = gtFrame === i;
+
+  // ground truth: filled like the prediction on annotated frames; only a contour when borrowed from a nearby frame
+  const gctx = $("gt").getContext("2d");
+  gctx.drawImage(im, 0, 0);
+  if (g) overlay(gctx, g.gt, exact ? alpha : 0, true);
+  $("gtcap").textContent = `expert segmentation, slice ${data.z0 + i}`;
+
+  const pctx = $("pred").getContext("2d");
+  pctx.drawImage(im, 0, 0);
+  overlay(pctx, m.pred, alpha, true);
+  if (g && $("gtOnPred").checked) overlay(pctx, g.gt, 0, true);
+  $("predcap").textContent = `model, slice ${data.z0 + i}`;
+
+  // comparison of enabled classes, only where real GT exists
+  const cctx = $("cmp").getContext("2d");
+  cctx.drawImage(im, 0, 0);
+  C.forEach(c => { $("df-" + c).textContent = ""; });
+  if (exact) {
+    let en = 0;
+    C.forEach((c, k) => { if (enabled[c]) en |= 1 << k; });
+    const out = cctx.getImageData(0, 0, S, S), o = out.data, a = 0.6;
+    for (let p = 0; p < S * S; p++) {
+      const pr = m.pred[p] & en, gt = m.gt[p] & en;
+      if (!pr && !gt) continue;
+      const col = (pr & ~gt) ? [239, 68, 68] : (gt & ~pr) ? [59, 130, 246] : [34, 197, 94];
+      const q = p * 4;
+      o[q] = o[q] * (1 - a) + col[0] * a; o[q + 1] = o[q + 1] * (1 - a) + col[1] * a; o[q + 2] = o[q + 2] * (1 - a) + col[2] * a;
+    }
+    cctx.putImageData(out, 0, 0);
+    // per-frame Dice per class
+    C.forEach((c, k) => {
+      const bit = 1 << k;
+      let tp = 0, sp = 0, sg = 0;
+      for (let p = 0; p < S * S; p++) { const a1 = m.pred[p] & bit, b1 = m.gt[p] & bit; if (a1) sp++; if (b1) sg++; if (a1 && b1) tp++; }
+      $("df-" + c).textContent = sp + sg ? (2 * tp / (sp + sg)).toFixed(2) : "–";
+    });
+    $("cmpcap").textContent = "enabled regions; tip: click one region name to compare it alone";
+  } else {
+    $("cmpcap").textContent = "no annotation on this frame (enable 'only annotated frames' or press ] )";
+  }
+
+  $("seek").value = i;
+  $("fno").textContent = `slice ${data.z0 + i} (${i + 1} / ${data.frames.length})`;
+  drawCursor();
+}
+
+let tlBase = null;
+function drawTimeline() {
+  const cv = $("timeline"), ctx = cv.getContext("2d"), W = cv.width, H = cv.height;
+  const lw = 150, rh = (H - 8) / C.length, n = data.prob.length;
+  ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+  ctx.font = "11px system-ui, sans-serif";
+  C.forEach((c, k) => {
+    const y = 4 + k * rh, [r, g, b] = COL[c];
+    ctx.fillStyle = `rgb(${r},${g},${b})`; ctx.fillText(c, 4, y + rh - 3);
+    for (let x = 0; x < W - lw; x++) {
+      const f = Math.round(x / (W - lw - 1) * (n - 1)), v = data.prob[f][k];
+      ctx.fillStyle = `rgb(${r * v | 0},${g * v | 0},${b * v | 0})`;
+      ctx.fillRect(lw + x, y, 1, rh - 2);
+    }
+  });
+  ctx.fillStyle = "#fff";
+  tlBase = ctx.getImageData(0, 0, W, H);
+  // GT presence dots per class (needs decoded masks)
+  Promise.all(data.annotated.map(f => getMask(f).then(m => [f, m]))).then(list => {
+    if (data !== window.VIEWER_DATA[cur.id]) return;
+    list.forEach(([f, m]) => {
+      const x = lw + f / Math.max(n - 1, 1) * (W - lw - 1);
+      C.forEach((c, k) => {
+        if (m.gt.some(v => v & (1 << k))) { ctx.beginPath(); ctx.arc(x, 4 + k * rh + rh / 2 - 1, 2, 0, 7); ctx.fill(); }
+      });
+    });
+    tlBase = ctx.getImageData(0, 0, W, H);
+    drawCursor();
+  });
+}
+function drawCursor() {
+  if (!tlBase) return;
+  const cv = $("timeline"), ctx = cv.getContext("2d"), W = cv.width, lw = 150, n = data.prob.length;
+  ctx.putImageData(tlBase, 0, 0);
+  const x = lw + frame / Math.max(n - 1, 1) * (W - lw - 1);
+  ctx.fillStyle = "#fff"; ctx.fillRect(x - 1, 0, 2, cv.height);
+}
+
+const onlyAnn = () => $("onlyAnn").checked && data && data.focus.length > 0;
+function go(i) {
+  if (!data) return;
+  i = Math.max(0, Math.min(data.frames.length - 1, i));
+  frame = onlyAnn() ? nearestAnnotated(i) : i;
+  draw();
+}
+function step(dir) { onlyAnn() ? jumpAnnotated(dir) : go(frame + dir); }
+function stop() { playing = false; clearInterval(timer); $("play").textContent = "▶ Play"; }
+function play() {
+  if (!data) return;
+  playing = true; $("play").textContent = "⏸ Pause";
+  const rate = IDX.fps * parseFloat($("speed").value);
+  timer = setInterval(() => {
+    const last = onlyAnn() ? data.focus[data.focus.length - 1] : data.frames.length - 1;
+    if (frame >= last) return stop();
+    step(1);
+  }, 1000 / rate);
+}
+function jumpAnnotated(dir) {
+  if (!data) return;
+  const a = dir > 0 ? data.focus.find(f => f > frame) : [...data.focus].reverse().find(f => f < frame);
+  if (a !== undefined) { frame = a; draw(); }
+}
+$("play").onclick = () => playing ? stop() : play();
+$("speed").onchange = () => { if (playing) { stop(); play(); } };
+$("onlyAnn").onchange = () => { if (playing) { stop(); play(); } go(frame); };
+function setMode(ann) {
+  $("onlyAnn").checked = ann;
+  $("modeAnn").classList.toggle("on", ann);
+  $("modeAll").classList.toggle("on", !ann);
+  $("onlyAnn").onchange();
+}
+$("modeAnn").onclick = () => setMode(true);
+$("modeAll").onclick = () => setMode(false);
+$("prev").onclick = () => step(-1);
+$("next").onclick = () => step(1);
+$("seek").oninput = e => go(parseInt(e.target.value));
+$("alpha").oninput = draw; $("hold").onchange = draw; $("gtOnPred").onchange = draw;
+$("timeline").onclick = e => {
+  const r = e.target.getBoundingClientRect(), W = e.target.width, lw = 150;
+  const x = (e.clientX - r.left) / r.width * W;
+  if (x >= lw) go(Math.round((x - lw) / (W - lw - 1) * (data.prob.length - 1)));
+};
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" && e.target.type !== "checkbox" && e.target.type !== "range") return;
+  if (e.key === " ") { e.preventDefault(); playing ? stop() : play(); }
+  else if (e.key === "ArrowLeft") step(-1);
+  else if (e.key === "ArrowRight") step(1);
+});
+buildList(); buildClasses();
+if (IDX.videos.length) loadVideo(IDX.videos[0].id);
+</script>
+</body>
+</html>

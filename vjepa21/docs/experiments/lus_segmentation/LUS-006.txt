@@ -1,0 +1,12 @@
+ID:            LUS-006
+Date:          2026-10-18
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  DGX jobs 7208 (array) and 7210_4..5, not started
+Status:        cancelled: DGX slurmctld crashed (SIGABRT) at 2026-10-18 17:34 while starting dependent array 7210; jobs 7208, 7210_4/5 never ran
+
+GOAL
+  Cached sweep clip 16 (6 configs) + cached DPT single frame.
+
+NOTES
+  Planned learning-rate/decoder sweep on cached clip-16 features. Superseded by the move to PERUN
+  and by LUS-007..010; not repeated.

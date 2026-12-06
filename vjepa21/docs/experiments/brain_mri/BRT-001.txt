@@ -1,0 +1,76 @@
+ID:            BRT-001
+Date:          2026-11-01
+Task:          brain tumour segmentation, BraTS 2024 adult glioma post-treatment, FLAIR (t2f) only
+Server / job:  PERUN job 140437 (jobs_perun/brats_train.slurm, brats_seg/train.py, TAG brats_auglora),
+               1x H200, 16 CPU, 64 GB, time limit 5 h, runtime 2 h 41 min (12:44-15:25 CET, ~9 min per epoch).
+               Before it: data preparation job 140432 (jobs_perun/brats_prepare.slurm, ~2 min) and smoke test 140435
+               (--smoke, pipeline check only, peak GPU memory 25 GB).
+Status:        finished
+
+GOAL
+  Train the best tested LUS setup (LUS-020/022: V-JEPA 2.1 ViT-B + LoRA 8 + DPT-lite + aug) on brain MRI, and get a
+  clean baseline on a patient-level split (the earlier project of the user: V-JEPA 2 ViT-L Dice 0.077, I-JEPA
+  0.07-0.73 on a leaky split).
+
+DATA
+  filtered_dataset.zip, 1,145 FLAIR scans / 518 patients, 182x218x182 at 1 mm; preprocessed to uint8 arrays
+  (brain 0.5-99.5 percentile -> 1-255), see data/BraTS/DATA.md.
+  Split splits/brats_patient_70_15_15.json (by patient, stratified by glioma type and site):
+  train 803 cases / 332 patients, val 172 / 94, test 170 / 92.
+  Targets (sigmoid channels): WT = labels 1+2+3, TC = 1+3, ET = 3, RC = 4 (resection cavity); ANY = label > 0 is
+  reported for comparison with the old runs.
+
+MODEL
+  V-JEPA 2.1 ViT-B/16 384 (vjepa2_1_vitb_dist_vitG_384.pt), frozen + LoRA rank 8 on qkv/proj; DPT-lite decoder
+  (layers 2/5/8/11), 4 output channels. Axial slices = video frames: clip of 32 consecutive slices (tubelet 2)
+  around the target slice; each slice padded to 218x218 and resized to 384x384; output resized back.
+
+HYPERPARAMETERS
+  Loss BCE + soft Dice (per channel); AdamW, lr 1e-3 decoder / 1e-4 LoRA, weight decay 1e-4, OneCycle; 15 epochs;
+  batch 8; per epoch 8 target slices per training case (half inside the tumour slice range) = 803 steps;
+  augmentation: affine (scale +-15 %, shift +-8 %, rotation +-10 deg), intensity jitter, horizontal flip; bf16.
+  Validation every epoch with slice stride 8; model selection by mean val Dice of WT/TC/ET.
+  Final val and test: every slice (stride 1), 3D Dice per case.
+
+RESULTS (best epoch 11; per-case 3D Dice mean, empty GT + empty prediction = 1; global Dice in brackets)
+  region   val              test             test cases with GT
+  WT       0.818 (0.878)    0.836 (0.873)    170
+  TC       0.440 (0.590)    0.381 (0.520)    130
+  ET       0.432 (0.494)    0.351 (0.443)    130
+  RC       0.524 (0.765)    0.551 (0.816)    150
+  ANY      0.859 (0.884)    0.868 (0.887)    170
+  mean WT/TC/ET  val 0.563, test 0.522
+  Val curve (stride 8, mean WT/TC/ET): 0.474 (ep 0) -> 0.526 (ep 1) -> 0.578 (ep 11) -> 0.574 (ep 14); flat after
+  ~epoch 8, no overfitting.
+
+CONTINGENCY TABLES (test, 170 scans; PERUN job 141285, brats_seg/confusion.py, outputs/perun/brats_auglora_140437/confusion_test.json)
+  Voxel confusion over brain voxels, rows GT, cols predicted (prediction -> one label: ET > TC(NETC) > WT(SNFH) > RC):
+               bg           NETC    SNFH       ET        RC        recall
+    bg         240,328,263  4,154   1,379,922  195,233   290,572   0.992
+    NETC       8,401        4,130   12,921     197,463   51,762    0.015
+    SNFH       814,977      2,289   7,857,606  858,761   20,920    0.822
+    ET         144,999      6,050   313,469    761,966   38,238    0.603
+    RC         397,876      10,721  93,401     162,046   2,486,625 0.789
+    precision  0.994        0.151   0.814      0.350     0.861
+  -> NETC is almost never predicted: 72 % of NETC voxels are labelled ET (the model finds the core but cannot split
+     it into NETC / ET from FLAIR; the predicted ET is about as large as TC).
+  Detection per region (GT present/absent x predicted present/absent, >= 1 voxel):
+    scan level   TC: TP 100 FN 30 FP 10 TN 30 (sens 0.77, spec 0.75); ET: 101/29/11/29 (0.78, 0.73);
+                 RC: 143/7/13/7 (0.95, 0.35); WT: all 170 scans have WT, all detected
+    slice level  WT: TP 11,137 FN 423 FP 577 TN 12,109 (sens 0.963, spec 0.955); TC 0.660 / 0.962;
+                 ET 0.662 / 0.957; RC 0.829 / 0.964
+
+CONCLUSIONS
+  - The LUS setup transfers well to MRI: whole tumour (oedema + core) Dice 0.84 on test from FLAIR alone; ANY
+    0.87 vs 0.077 of the earlier V-JEPA 2 run (different split and pipeline, the old split leaked patients).
+  - TC and ET are weak (0.35-0.38): enhancing tumour is defined on T1 contrast (t1c), which is not used; from
+    FLAIR alone these regions are hard to see. This is a limitation of the single modality, not of the model.
+  - RC is found well globally (0.82) but the per-case mean is lower (0.55): small cavities are missed.
+  - Next ideas: longer training or higher LR are unlikely to help much (flat curve); adding t1c would be the
+    main lever for TC/ET, if the user allows a second modality.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/brats_auglora_140437/{best.pt,metrics.json,test_preds/}
+        log code/logs/zs_brats_lora_140437.out
+  Local: outputs/perun/brats_auglora_140437/metrics.json
+  Visualisation (16 test scans, viewer + MP4): PERUN job 140565 (jobs_perun/brats_visualize.slurm), outputs/perun/vis_brt001_140565/

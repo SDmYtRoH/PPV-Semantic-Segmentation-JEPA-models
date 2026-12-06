@@ -1,0 +1,60 @@
+ID:            LUS-005
+Date:          2026-10-18
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  DGX: cache job 7209 (shard:15, 32 CPU, 5 min); decoder jobs 7210_0..3 (shard:8, 8 CPU, 32 GB, limit 3 h), 18-28 min each
+Status:        finished
+
+GOAL
+  Linear probes on cached features (single frame): last vs 4 layers, lr 1e-3/5e-3.
+
+DATA
+  APVV_Lung revision_8 (lung ultrasound videos): 247 annotated videos, 8286 annotated frames
+  (about every 10th frame), 9 polygon classes; split splits/measurement_70_15_15.json
+  (by measurement/session, stratified by class): train 5778 frames / 170 videos / 63 measurements,
+  val 1250 / 35 / 15, test 1258 / 42 / 19.
+  Preprocessing: square crop around the ultrasound area (frame_usg_area, margin x1.3), resize to
+  384x384, grayscale repeated to 3 channels, ImageNet normalisation; input: single frame; frozen-encoder tokens of layers 2/5/8/11 cached once to disk (fp16) incl. flipped copies for train.
+
+MODEL
+  Encoder: V-JEPA 2.1 ViT-B/16, 384 px (vjepa2_1_vitb_dist_vitG_384.pt, ema_encoder), frozen.
+  Decoder: linear probe = BatchNorm + 1x1 conv over patch tokens (last layer or concat of layers 2,5,8,11), bilinear x16 upsampling.
+  Output: 9 channels, sigmoid per class (multi-label), threshold 0.5; last bias init for p=0.01.
+
+TRAINING
+  Loss: BCEWithLogits + soft Dice (weight 1, batch-level, only classes present in the batch).
+  Optimizer: AdamW, weight decay 1e-4; schedule OneCycleLR (10% warm-up, cosine), per step.
+  lr 1e-3 or 5e-3 (4 runs); epochs 30; batch size 32; augmentation: horizontal flip p=0.5;
+  precision bf16 autocast; seed 0.
+  Model selection: epoch with the best val macro Dice (global pixel Dice per class, mean over
+  classes present in val); that checkpoint is evaluated on val and test.
+
+RESULTS (best checkpoint)
+  Metric: Dice = 2TP/(2TP+FP+FN) over all pixels of a class in the set (background is not
+  counted); macro = mean over the 9 classes.
+  Runs (val / test macro Dice, best epoch):
+    linear last, lr1e-3        val 0.361  test 0.300  best epoch 9
+    linear last, lr5e-3        val 0.361  test 0.308  best epoch 7
+    linear 4 layers, lr1e-3    val 0.382  test 0.308  best epoch 12
+    linear 4 layers, lr5e-3    val 0.391  test 0.333  best epoch 12
+  Per-class below = best run (linear 4 layers, lr5e-3).
+
+  Best epoch: 12 of 30
+  Macro Dice: val 0.391 | test 0.333   (macro IoU test 0.221, per-frame Dice test 0.326)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.530   0.514   0.547   0.891              42
+  spleen               0.340   0.675   0.227   0.990              81
+  liver                0.667   0.602   0.748   1.000              94
+  aline                0.204   0.162   0.275   0.711              182
+  bline                0.204   0.241   0.177   0.489              103
+  lung_atelectasis     0.001   0.010   0.000   0.850              49
+  lungslidingabsent    0.420   0.506   0.359   0.502              154
+  lungslidingpresent   0.567   0.478   0.697   0.998              248
+  pleural_effusion     0.062   0.258   0.035   0.450              24
+
+CONCLUSIONS
+  4 layers > last layer. Cached training was slower than expected (val metrics on CPU, page cache limited by 32 GB job RAM); both fixed in code (GPU metrics, more RAM).
+
+ARTIFACTS
+  DGX /home/ds754an/dp/ZS_2026/outputs/stage1/s1_img_linear_* ; cache /home/ds754an/dp/ZS_2026/cache/feats_img (50 GB), feats_vid16 (25 GB)

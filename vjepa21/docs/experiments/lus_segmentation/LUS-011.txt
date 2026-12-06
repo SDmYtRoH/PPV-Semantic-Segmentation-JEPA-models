@@ -1,0 +1,47 @@
+ID:            LUS-011
+Date:          2026-10-24
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130497 (jobs_perun/clip64.slurm), 1x H200, 16 CPU, 96 GB, time limit 4 h,
+               runtime 2 h 04 min (~8 min/epoch)
+Status:        finished
+
+GOAL
+  Does a longer clip help? Clip 64 frames (~2 s) vs 32 (LUS-009), stage 1 only; everything else as LUS-009.
+
+DATA
+  OLD data and split (as LUS-001..010): frames_label_full_final_all.csv, splits/measurement_70_15_15.json,
+  train 5778 / val 1250 / test 1258 frames. Clip of 64 frames (32 temporal token slots x 24x24).
+
+MODEL
+  V-JEPA 2.1 ViT-B/16 384 (vjepa2_1_vitb_dist_vitG_384.pt, ema_encoder), frozen; DPT-lite decoder (3.44M).
+
+TRAINING
+  BCE + soft Dice; AdamW wd 1e-4, OneCycleLR, lr 1e-3; 15 epochs; batch 8; hflip; bf16; seed 0.
+  GPU memory 7.5 GB (4.0 GB with clip 32).
+
+RESULTS (best checkpoint)
+  Best epoch: 8 of 15
+  Macro Dice: val 0.491 | test 0.391   (macro IoU test 0.269, per-frame Dice test 0.404)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.536   0.413   0.764   0.934              27
+  spleen               0.297   0.763   0.184   0.890              19
+  liver                0.720   0.589   0.925   1.000              102
+  aline                0.416   0.496   0.358   0.690              28
+  bline                0.158   0.098   0.421   0.979              336
+  lung_atelectasis     0.000   0.000   0.000   1.000              117
+  lungslidingabsent    0.538   0.864   0.391   0.642              3
+  lungslidingpresent   0.660   0.551   0.823   0.999              186
+  pleural_effusion     0.193   0.142   0.302   0.800              99
+  Val curve: 0.235 0.319 0.342 0.431 0.429 0.383 0.425 0.447 0.491 0.446 0.475 0.466 0.470 0.463 0.469
+
+CONCLUSIONS
+  - Clip 64 does not beat clip 32: val +0.019 but test -0.026 vs LUS-009 (0.417); B-lines collapse on test
+    (0.29 -> 0.16, 336 false-positive frames), A-lines slightly lower (0.44 -> 0.42).
+  - 2x slower (8 vs 3.6 min/epoch). Consistent with the literature review (no gain beyond 32-64 frames).
+  - Keep clip 32 as default. Clip 64 was not repeated on data v2.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/clip64_130497/stage1/ ; log code/logs/zs_clip64_130497.out
+  Local copy of metrics: outputs/perun/clip64_130497/stage1/metrics.json

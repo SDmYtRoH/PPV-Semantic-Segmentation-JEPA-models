@@ -1,0 +1,51 @@
+ID:            LUS-016
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130586, 1x H200, 16 CPU, 64 GB, time limit 4 h, runtime ~2 h 05 min (~8 min/epoch)
+Status:        finished
+
+GOAL
+  Literature recommendation #6: parameter-efficient adaptation of the encoder with LoRA instead of unfreezing
+  blocks (which overfitted in LUS-007/008/010). One change vs LUS-012.
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012 (train 6350 / val 1410 / test 1373 frames,
+  278 videos; see EXPERIMENTS.md "Data v2").
+
+MODEL
+  As LUS-012 (ViT-B/16 384, DPT-lite) + LoRA rank 8, alpha 8 on attn.qkv and attn.proj of all 12 encoder
+  blocks (vjepa_seg/model.py LoRALinear; B initialised to 0); base weights frozen. Trainable: decoder 3.44M + LoRA 0.44M.
+  GPU memory 25 GB (backprop through the whole encoder).
+
+TRAINING
+  As LUS-012 (BCE + soft Dice, AdamW wd 1e-4, OneCycle, 15 epochs, batch 8, hflip, bf16, seed 0);
+  decoder lr 1e-3, LoRA lr 1e-4 (--lora_rank 8 --backbone_lr 1e-4). Trained from scratch (no stage-1 init).
+  Model selection: best val macro Dice; that checkpoint is evaluated on val and test (centre frame).
+
+RESULTS (best checkpoint)
+  Best epoch: 9 of 15
+  Macro Dice: val 0.559 | test 0.408   (macro IoU test 0.281, per-frame Dice test 0.439)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.481   0.514   0.452   1.000              44
+  spleen               0.263   0.585   0.170   0.645              42
+  liver                0.529   0.544   0.515   0.885              93
+  aline                0.044   0.393   0.023   0.110              33
+  bline                0.325   0.485   0.244   0.726              62
+  lung_atelectasis     0.281   0.495   0.196   0.848              34
+  lungslidingabsent    0.296   0.484   0.213   0.719              220
+  lungslidingpresent   0.643   0.664   0.624   0.985              247
+  pleural_effusion     0.807   0.746   0.879   0.962              33
+  Val per class: lung 0.617, spleen 0.600, liver 0.718, aline 0.369, bline 0.400, lung_atelectasis 0.617, lungslidingabsent 0.520, lungslidingpresent 0.653, pleural_effusion 0.535
+  Val curve: 0.283 0.398 0.498 0.523 0.536 0.516 0.544 0.533 0.547 0.559 0.546 0.545 0.557 0.544 0.542
+
+CONCLUSIONS
+  - Best v2 val so far: 0.559 (+0.043 vs LUS-012, far above seed noise ~0.003); val stays 0.54-0.56 in late epochs
+    (no overfitting, unlike block unfreezing). Big val gains on atelectasis (+0.12) and liver (+0.09).
+  - Test 0.408 = unchanged (within noise). The val gain does not transfer to the 8-group test set.
+  - Next: combine with --aug (LUS-019).
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_lora8_130586/stage1/ ; log code/logs/zs_v2_c32_lora_130586.out
+  Local copy of metrics: outputs/perun/v2_c32_lora8_130586/stage1/metrics.json

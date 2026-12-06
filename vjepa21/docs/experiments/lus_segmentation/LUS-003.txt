@@ -1,0 +1,55 @@
+ID:            LUS-003
+Date:          2026-10-18
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  DGX job 7203, A100 shard:15, 16 CPU, limit 12 h, runtime 30 min
+Status:        finished
+
+GOAL
+  DPT decoder, single frame, frozen encoder.
+
+DATA
+  APVV_Lung revision_8 (lung ultrasound videos): 247 annotated videos, 8286 annotated frames
+  (about every 10th frame), 9 polygon classes; split splits/measurement_70_15_15.json
+  (by measurement/session, stratified by class): train 5778 frames / 170 videos / 63 measurements,
+  val 1250 / 35 / 15, test 1258 / 42 / 19.
+  Preprocessing: square crop around the ultrasound area (frame_usg_area, margin x1.3), resize to
+  384x384, grayscale repeated to 3 channels, ImageNet normalisation; input: single annotated frame (image tokenizer).
+
+MODEL
+  Encoder: V-JEPA 2.1 ViT-B/16, 384 px (vjepa2_1_vitb_dist_vitG_384.pt, ema_encoder), frozen.
+  Decoder: DPT-lite, 3.44M params: tokens of layers 2/5/8/11 -> 1x1 proj 128 ch -> pyramid
+  96/48/24/12 -> 4 DPT fusion blocks (residual conv units, x2 upsampling) -> concat with a
+  conv stem of the raw frame (32 ch @192) -> 2x Conv-BN-ReLU -> upsample to 384 -> 1x1 conv.
+  Output: 9 channels, sigmoid per class (multi-label), threshold 0.5; last bias init for p=0.01.
+
+TRAINING
+  Loss: BCEWithLogits + soft Dice (weight 1, batch-level, only classes present in the batch).
+  Optimizer: AdamW, weight decay 1e-4; schedule OneCycleLR (10% warm-up, cosine), per step.
+  lr 1e-3; epochs 15; batch size 8; augmentation: horizontal flip p=0.5;
+  precision bf16 autocast; seed 0.
+  Model selection: epoch with the best val macro Dice (global pixel Dice per class, mean over
+  classes present in val); that checkpoint is evaluated on val and test.
+
+RESULTS (best checkpoint)
+  Metric: Dice = 2TP/(2TP+FP+FN) over all pixels of a class in the set (background is not
+  counted); macro = mean over the 9 classes.
+  Best epoch: 9 of 15
+  Macro Dice: val 0.451 | test 0.348   (macro IoU test 0.238, per-frame Dice test 0.382)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.555   0.466   0.687   0.940              21
+  spleen               0.335   0.738   0.216   0.880              42
+  liver                0.743   0.645   0.876   1.000              73
+  aline                0.296   0.378   0.243   0.690              42
+  bline                0.152   0.110   0.244   0.872              229
+  lung_atelectasis     0.000   0.000   0.000   0.850              64
+  lungslidingabsent    0.344   0.659   0.233   0.568              37
+  lungslidingpresent   0.642   0.563   0.748   0.993              193
+  pleural_effusion     0.062   0.047   0.092   0.500              113
+
+CONCLUSIONS
+  DPT beats linear on the same input (+0.05 test vs LUS-001).
+
+ARTIFACTS
+  DGX /home/ds754an/dp/ZS_2026/outputs/base_dpt_img_7203/ ; log code/logs/vjepa21_seg_7203.out

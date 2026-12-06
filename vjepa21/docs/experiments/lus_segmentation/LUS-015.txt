@@ -1,0 +1,50 @@
+ID:            LUS-015
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130529, 1x H200, 16 CPU, 64 GB, time limit 4 h, runtime ~2 h 00 min (~7.9 min/epoch)
+Status:        finished
+
+GOAL
+  Literature recommendation #2: larger encoder. V-JEPA 2.1 ViT-L/16 384 (distilled from ViT-G), frozen, instead of
+  ViT-B. One change vs LUS-012.
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012 (train 6350 / val 1410 / test 1373 frames,
+  278 videos; see EXPERIMENTS.md "Data v2").
+
+MODEL
+  V-JEPA 2.1 ViT-L/16 384 (vjepa2_1_vitl_dist_vitG_384.pt from dl.fbaipublicfiles.com/vjepa2, ema_encoder,
+  304.7M params), frozen; DPT-lite decoder on its hierarchical layers 5/11/17/23 (dim 1024 -> 1x1 proj 128 ch);
+  9 sigmoid outputs. GPU memory 5.7 GB.
+
+TRAINING
+  As LUS-012 (BCE + soft Dice, AdamW wd 1e-4, OneCycle lr 1e-3, 15 epochs, batch 8, hflip, bf16, seed 0);
+  --encoder vitl --ckpt .../vjepa2_1_vitl_dist_vitG_384.pt.
+  Model selection: best val macro Dice; that checkpoint is evaluated on val and test (centre frame).
+
+RESULTS (best checkpoint)
+  Best epoch: 10 of 15
+  Macro Dice: val 0.510 | test 0.413   (macro IoU test 0.282, per-frame Dice test 0.444)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.388   0.366   0.412   0.881              38
+  spleen               0.299   0.576   0.202   0.694              60
+  liver                0.467   0.472   0.462   0.977              142
+  aline                0.037   0.451   0.019   0.085              25
+  bline                0.365   0.384   0.348   0.758              65
+  lung_atelectasis     0.362   0.446   0.304   0.924              98
+  lungslidingabsent    0.372   0.534   0.285   0.629              148
+  lungslidingpresent   0.619   0.680   0.568   0.985              218
+  pleural_effusion     0.808   0.735   0.896   0.962              28
+  Val per class: lung 0.485, spleen 0.548, liver 0.621, aline 0.406, bline 0.361, lung_atelectasis 0.382, lungslidingabsent 0.573, lungslidingpresent 0.661, pleural_effusion 0.558
+  Val curve: 0.290 0.340 0.404 0.473 0.485 0.488 0.470 0.484 0.499 0.503 0.510 0.495 0.504 0.493 0.487
+
+CONCLUSIONS
+  - No gain over ViT-B on our data: val 0.510 vs 0.516, test 0.413 vs 0.409 (within seed noise, see LUS-017),
+    at 2x the time. Unlike the paper's ADE20K/Cityscapes gains, the bigger frozen encoder does not help LUS.
+  - Effusion test 0.81 (best so far), lung 0.39 (worst). Not worth pursuing frozen; ViT-L + LoRA untested.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_vitl_130529/stage1/ ; log code/logs/zs_v2_c32_vitl_130529.out
+  Local copy of metrics: outputs/perun/v2_c32_vitl_130529/stage1/metrics.json

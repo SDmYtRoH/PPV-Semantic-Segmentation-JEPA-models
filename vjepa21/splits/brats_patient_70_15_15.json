@@ -1,0 +1,8017 @@
+[
+ {
+  "name": "BraTS-GLI-00005-100",
+  "patient": "BraTS-GLI-00005",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00005-101",
+  "patient": "BraTS-GLI-00005",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00006-100",
+  "patient": "BraTS-GLI-00006",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00006-101",
+  "patient": "BraTS-GLI-00006",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00009-100",
+  "patient": "BraTS-GLI-00009",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00009-101",
+  "patient": "BraTS-GLI-00009",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00020-100",
+  "patient": "BraTS-GLI-00020",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00020-101",
+  "patient": "BraTS-GLI-00020",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00027-100",
+  "patient": "BraTS-GLI-00027",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00027-101",
+  "patient": "BraTS-GLI-00027",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00033-100",
+  "patient": "BraTS-GLI-00033",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00033-101",
+  "patient": "BraTS-GLI-00033",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00046-100",
+  "patient": "BraTS-GLI-00046",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00046-101",
+  "patient": "BraTS-GLI-00046",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00060-100",
+  "patient": "BraTS-GLI-00060",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00060-101",
+  "patient": "BraTS-GLI-00060",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00063-100",
+  "patient": "BraTS-GLI-00063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00063-101",
+  "patient": "BraTS-GLI-00063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00078-100",
+  "patient": "BraTS-GLI-00078",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00078-101",
+  "patient": "BraTS-GLI-00078",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00080-100",
+  "patient": "BraTS-GLI-00080",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00080-101",
+  "patient": "BraTS-GLI-00080",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00085-100",
+  "patient": "BraTS-GLI-00085",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00085-101",
+  "patient": "BraTS-GLI-00085",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00096-100",
+  "patient": "BraTS-GLI-00096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00096-101",
+  "patient": "BraTS-GLI-00096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00463-100",
+  "patient": "BraTS-GLI-00463",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00463-101",
+  "patient": "BraTS-GLI-00463",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00469-100",
+  "patient": "BraTS-GLI-00469",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00469-101",
+  "patient": "BraTS-GLI-00469",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00472-100",
+  "patient": "BraTS-GLI-00472",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00472-101",
+  "patient": "BraTS-GLI-00472",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00483-100",
+  "patient": "BraTS-GLI-00483",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00483-101",
+  "patient": "BraTS-GLI-00483",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00491-100",
+  "patient": "BraTS-GLI-00491",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00491-101",
+  "patient": "BraTS-GLI-00491",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00498-100",
+  "patient": "BraTS-GLI-00498",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00498-101",
+  "patient": "BraTS-GLI-00498",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00505-100",
+  "patient": "BraTS-GLI-00505",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00505-101",
+  "patient": "BraTS-GLI-00505",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00506-100",
+  "patient": "BraTS-GLI-00506",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00506-101",
+  "patient": "BraTS-GLI-00506",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00512-100",
+  "patient": "BraTS-GLI-00512",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00512-101",
+  "patient": "BraTS-GLI-00512",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00517-100",
+  "patient": "BraTS-GLI-00517",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00517-101",
+  "patient": "BraTS-GLI-00517",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00518-100",
+  "patient": "BraTS-GLI-00518",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00518-101",
+  "patient": "BraTS-GLI-00518",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00529-100",
+  "patient": "BraTS-GLI-00529",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00529-101",
+  "patient": "BraTS-GLI-00529",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00547-100",
+  "patient": "BraTS-GLI-00547",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00547-101",
+  "patient": "BraTS-GLI-00547",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00549-100",
+  "patient": "BraTS-GLI-00549",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00549-101",
+  "patient": "BraTS-GLI-00549",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00553-100",
+  "patient": "BraTS-GLI-00553",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00553-101",
+  "patient": "BraTS-GLI-00553",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00556-100",
+  "patient": "BraTS-GLI-00556",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-00556-101",
+  "patient": "BraTS-GLI-00556",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02060-100",
+  "patient": "BraTS-GLI-02060",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02060-101",
+  "patient": "BraTS-GLI-02060",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02061-100",
+  "patient": "BraTS-GLI-02061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02061-101",
+  "patient": "BraTS-GLI-02061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02061-102",
+  "patient": "BraTS-GLI-02061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02061-103",
+  "patient": "BraTS-GLI-02061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-100",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-101",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-102",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-103",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-104",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02062-105",
+  "patient": "BraTS-GLI-02062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-100",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-101",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-102",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-103",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-104",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-105",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02063-106",
+  "patient": "BraTS-GLI-02063",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02064-100",
+  "patient": "BraTS-GLI-02064",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02064-101",
+  "patient": "BraTS-GLI-02064",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02064-102",
+  "patient": "BraTS-GLI-02064",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-100",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-101",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-102",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-103",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-104",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02066-105",
+  "patient": "BraTS-GLI-02066",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02068-100",
+  "patient": "BraTS-GLI-02068",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02068-101",
+  "patient": "BraTS-GLI-02068",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02069-100",
+  "patient": "BraTS-GLI-02069",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02069-101",
+  "patient": "BraTS-GLI-02069",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02069-102",
+  "patient": "BraTS-GLI-02069",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02069-103",
+  "patient": "BraTS-GLI-02069",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02070-100",
+  "patient": "BraTS-GLI-02070",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02070-101",
+  "patient": "BraTS-GLI-02070",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02070-102",
+  "patient": "BraTS-GLI-02070",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02071-100",
+  "patient": "BraTS-GLI-02071",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02071-101",
+  "patient": "BraTS-GLI-02071",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-100",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-101",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-102",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-103",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-104",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02072-105",
+  "patient": "BraTS-GLI-02072",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02074-100",
+  "patient": "BraTS-GLI-02074",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02074-101",
+  "patient": "BraTS-GLI-02074",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02076-100",
+  "patient": "BraTS-GLI-02076",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02076-101",
+  "patient": "BraTS-GLI-02076",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02077-100",
+  "patient": "BraTS-GLI-02077",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02077-101",
+  "patient": "BraTS-GLI-02077",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02078-100",
+  "patient": "BraTS-GLI-02078",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02078-101",
+  "patient": "BraTS-GLI-02078",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02078-102",
+  "patient": "BraTS-GLI-02078",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02078-103",
+  "patient": "BraTS-GLI-02078",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02079-100",
+  "patient": "BraTS-GLI-02079",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02079-101",
+  "patient": "BraTS-GLI-02079",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02081-100",
+  "patient": "BraTS-GLI-02081",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02081-101",
+  "patient": "BraTS-GLI-02081",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02081-102",
+  "patient": "BraTS-GLI-02081",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-100",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-101",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-102",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-103",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-104",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-105",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02082-106",
+  "patient": "BraTS-GLI-02082",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02083-100",
+  "patient": "BraTS-GLI-02083",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02083-101",
+  "patient": "BraTS-GLI-02083",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02083-102",
+  "patient": "BraTS-GLI-02083",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02083-103",
+  "patient": "BraTS-GLI-02083",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02084-100",
+  "patient": "BraTS-GLI-02084",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02084-101",
+  "patient": "BraTS-GLI-02084",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02084-102",
+  "patient": "BraTS-GLI-02084",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02084-103",
+  "patient": "BraTS-GLI-02084",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-100",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-101",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-102",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-103",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-104",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02085-105",
+  "patient": "BraTS-GLI-02085",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02086-100",
+  "patient": "BraTS-GLI-02086",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02086-101",
+  "patient": "BraTS-GLI-02086",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02087-100",
+  "patient": "BraTS-GLI-02087",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02087-101",
+  "patient": "BraTS-GLI-02087",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02087-102",
+  "patient": "BraTS-GLI-02087",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02088-100",
+  "patient": "BraTS-GLI-02088",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02088-101",
+  "patient": "BraTS-GLI-02088",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02088-102",
+  "patient": "BraTS-GLI-02088",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02089-100",
+  "patient": "BraTS-GLI-02089",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02089-101",
+  "patient": "BraTS-GLI-02089",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02091-100",
+  "patient": "BraTS-GLI-02091",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02091-101",
+  "patient": "BraTS-GLI-02091",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02091-102",
+  "patient": "BraTS-GLI-02091",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02091-103",
+  "patient": "BraTS-GLI-02091",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-100",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-101",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-102",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-103",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-104",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02092-105",
+  "patient": "BraTS-GLI-02092",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-100",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-101",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-102",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-103",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-104",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-105",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-106",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-107",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-108",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02093-109",
+  "patient": "BraTS-GLI-02093",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02096-100",
+  "patient": "BraTS-GLI-02096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02096-101",
+  "patient": "BraTS-GLI-02096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02096-102",
+  "patient": "BraTS-GLI-02096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02096-103",
+  "patient": "BraTS-GLI-02096",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02099-100",
+  "patient": "BraTS-GLI-02099",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02099-101",
+  "patient": "BraTS-GLI-02099",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02100-100",
+  "patient": "BraTS-GLI-02100",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02100-101",
+  "patient": "BraTS-GLI-02100",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02101-100",
+  "patient": "BraTS-GLI-02101",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02101-101",
+  "patient": "BraTS-GLI-02101",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02102-100",
+  "patient": "BraTS-GLI-02102",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02102-101",
+  "patient": "BraTS-GLI-02102",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-100",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-101",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-102",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-103",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-104",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-105",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02103-106",
+  "patient": "BraTS-GLI-02103",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02104-100",
+  "patient": "BraTS-GLI-02104",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02104-101",
+  "patient": "BraTS-GLI-02104",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-100",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-101",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-102",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-103",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-104",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-105",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-106",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02105-107",
+  "patient": "BraTS-GLI-02105",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02106-100",
+  "patient": "BraTS-GLI-02106",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02106-101",
+  "patient": "BraTS-GLI-02106",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02106-102",
+  "patient": "BraTS-GLI-02106",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02108-100",
+  "patient": "BraTS-GLI-02108",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02108-101",
+  "patient": "BraTS-GLI-02108",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02110-100",
+  "patient": "BraTS-GLI-02110",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02110-101",
+  "patient": "BraTS-GLI-02110",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02112-100",
+  "patient": "BraTS-GLI-02112",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02112-101",
+  "patient": "BraTS-GLI-02112",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02112-102",
+  "patient": "BraTS-GLI-02112",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02112-103",
+  "patient": "BraTS-GLI-02112",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02114-100",
+  "patient": "BraTS-GLI-02114",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02114-101",
+  "patient": "BraTS-GLI-02114",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02115-100",
+  "patient": "BraTS-GLI-02115",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02115-101",
+  "patient": "BraTS-GLI-02115",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02116-100",
+  "patient": "BraTS-GLI-02116",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02116-101",
+  "patient": "BraTS-GLI-02116",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02118-100",
+  "patient": "BraTS-GLI-02118",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02118-101",
+  "patient": "BraTS-GLI-02118",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02119-100",
+  "patient": "BraTS-GLI-02119",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02119-101",
+  "patient": "BraTS-GLI-02119",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02119-102",
+  "patient": "BraTS-GLI-02119",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02120-100",
+  "patient": "BraTS-GLI-02120",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02120-101",
+  "patient": "BraTS-GLI-02120",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02123-100",
+  "patient": "BraTS-GLI-02123",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02123-101",
+  "patient": "BraTS-GLI-02123",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02123-102",
+  "patient": "BraTS-GLI-02123",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02123-103",
+  "patient": "BraTS-GLI-02123",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02124-100",
+  "patient": "BraTS-GLI-02124",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02124-101",
+  "patient": "BraTS-GLI-02124",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02128-100",
+  "patient": "BraTS-GLI-02128",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02128-101",
+  "patient": "BraTS-GLI-02128",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02128-102",
+  "patient": "BraTS-GLI-02128",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02128-103",
+  "patient": "BraTS-GLI-02128",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-100",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-101",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-102",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-103",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-104",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-105",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02129-106",
+  "patient": "BraTS-GLI-02129",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02131-100",
+  "patient": "BraTS-GLI-02131",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02131-101",
+  "patient": "BraTS-GLI-02131",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02131-102",
+  "patient": "BraTS-GLI-02131",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02131-103",
+  "patient": "BraTS-GLI-02131",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02132-100",
+  "patient": "BraTS-GLI-02132",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02132-101",
+  "patient": "BraTS-GLI-02132",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02132-102",
+  "patient": "BraTS-GLI-02132",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02132-103",
+  "patient": "BraTS-GLI-02132",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02132-104",
+  "patient": "BraTS-GLI-02132",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02135-100",
+  "patient": "BraTS-GLI-02135",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02135-101",
+  "patient": "BraTS-GLI-02135",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02136-100",
+  "patient": "BraTS-GLI-02136",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02136-101",
+  "patient": "BraTS-GLI-02136",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02136-102",
+  "patient": "BraTS-GLI-02136",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02136-103",
+  "patient": "BraTS-GLI-02136",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02137-100",
+  "patient": "BraTS-GLI-02137",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02137-101",
+  "patient": "BraTS-GLI-02137",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02137-102",
+  "patient": "BraTS-GLI-02137",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02137-103",
+  "patient": "BraTS-GLI-02137",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02138-100",
+  "patient": "BraTS-GLI-02138",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02138-101",
+  "patient": "BraTS-GLI-02138",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02139-100",
+  "patient": "BraTS-GLI-02139",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02139-101",
+  "patient": "BraTS-GLI-02139",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02139-102",
+  "patient": "BraTS-GLI-02139",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02139-103",
+  "patient": "BraTS-GLI-02139",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02141-100",
+  "patient": "BraTS-GLI-02141",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02141-101",
+  "patient": "BraTS-GLI-02141",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02143-100",
+  "patient": "BraTS-GLI-02143",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02143-101",
+  "patient": "BraTS-GLI-02143",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02143-102",
+  "patient": "BraTS-GLI-02143",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02143-103",
+  "patient": "BraTS-GLI-02143",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02143-104",
+  "patient": "BraTS-GLI-02143",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02144-100",
+  "patient": "BraTS-GLI-02144",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02144-101",
+  "patient": "BraTS-GLI-02144",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02145-100",
+  "patient": "BraTS-GLI-02145",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02145-101",
+  "patient": "BraTS-GLI-02145",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02146-100",
+  "patient": "BraTS-GLI-02146",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02146-101",
+  "patient": "BraTS-GLI-02146",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02146-102",
+  "patient": "BraTS-GLI-02146",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02146-103",
+  "patient": "BraTS-GLI-02146",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02147-100",
+  "patient": "BraTS-GLI-02147",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02147-101",
+  "patient": "BraTS-GLI-02147",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02149-100",
+  "patient": "BraTS-GLI-02149",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02149-101",
+  "patient": "BraTS-GLI-02149",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02149-102",
+  "patient": "BraTS-GLI-02149",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02149-103",
+  "patient": "BraTS-GLI-02149",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02149-104",
+  "patient": "BraTS-GLI-02149",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02151-100",
+  "patient": "BraTS-GLI-02151",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02151-101",
+  "patient": "BraTS-GLI-02151",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02151-102",
+  "patient": "BraTS-GLI-02151",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02153-100",
+  "patient": "BraTS-GLI-02153",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02153-101",
+  "patient": "BraTS-GLI-02153",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02153-102",
+  "patient": "BraTS-GLI-02153",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02153-103",
+  "patient": "BraTS-GLI-02153",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02154-100",
+  "patient": "BraTS-GLI-02154",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02154-101",
+  "patient": "BraTS-GLI-02154",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02155-100",
+  "patient": "BraTS-GLI-02155",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02155-101",
+  "patient": "BraTS-GLI-02155",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02156-100",
+  "patient": "BraTS-GLI-02156",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02156-101",
+  "patient": "BraTS-GLI-02156",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02157-100",
+  "patient": "BraTS-GLI-02157",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02157-101",
+  "patient": "BraTS-GLI-02157",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02158-100",
+  "patient": "BraTS-GLI-02158",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02158-101",
+  "patient": "BraTS-GLI-02158",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02160-100",
+  "patient": "BraTS-GLI-02160",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02160-101",
+  "patient": "BraTS-GLI-02160",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02160-102",
+  "patient": "BraTS-GLI-02160",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02162-100",
+  "patient": "BraTS-GLI-02162",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02162-101",
+  "patient": "BraTS-GLI-02162",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02164-100",
+  "patient": "BraTS-GLI-02164",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02164-101",
+  "patient": "BraTS-GLI-02164",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02164-102",
+  "patient": "BraTS-GLI-02164",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02164-103",
+  "patient": "BraTS-GLI-02164",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02164-104",
+  "patient": "BraTS-GLI-02164",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02165-100",
+  "patient": "BraTS-GLI-02165",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02165-101",
+  "patient": "BraTS-GLI-02165",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02166-100",
+  "patient": "BraTS-GLI-02166",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02166-101",
+  "patient": "BraTS-GLI-02166",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02167-100",
+  "patient": "BraTS-GLI-02167",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02167-101",
+  "patient": "BraTS-GLI-02167",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02169-100",
+  "patient": "BraTS-GLI-02169",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02169-101",
+  "patient": "BraTS-GLI-02169",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02169-102",
+  "patient": "BraTS-GLI-02169",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02170-100",
+  "patient": "BraTS-GLI-02170",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02170-101",
+  "patient": "BraTS-GLI-02170",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02170-102",
+  "patient": "BraTS-GLI-02170",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02171-100",
+  "patient": "BraTS-GLI-02171",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02171-101",
+  "patient": "BraTS-GLI-02171",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02172-100",
+  "patient": "BraTS-GLI-02172",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02172-101",
+  "patient": "BraTS-GLI-02172",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02174-100",
+  "patient": "BraTS-GLI-02174",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02174-101",
+  "patient": "BraTS-GLI-02174",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02175-100",
+  "patient": "BraTS-GLI-02175",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02175-101",
+  "patient": "BraTS-GLI-02175",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02175-102",
+  "patient": "BraTS-GLI-02175",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02175-103",
+  "patient": "BraTS-GLI-02175",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02176-100",
+  "patient": "BraTS-GLI-02176",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02176-101",
+  "patient": "BraTS-GLI-02176",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02176-102",
+  "patient": "BraTS-GLI-02176",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02176-103",
+  "patient": "BraTS-GLI-02176",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02178-100",
+  "patient": "BraTS-GLI-02178",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02178-101",
+  "patient": "BraTS-GLI-02178",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02178-102",
+  "patient": "BraTS-GLI-02178",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02181-100",
+  "patient": "BraTS-GLI-02181",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02181-101",
+  "patient": "BraTS-GLI-02181",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02181-102",
+  "patient": "BraTS-GLI-02181",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02184-100",
+  "patient": "BraTS-GLI-02184",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02184-101",
+  "patient": "BraTS-GLI-02184",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02185-100",
+  "patient": "BraTS-GLI-02185",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02185-101",
+  "patient": "BraTS-GLI-02185",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02185-102",
+  "patient": "BraTS-GLI-02185",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02186-100",
+  "patient": "BraTS-GLI-02186",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02186-101",
+  "patient": "BraTS-GLI-02186",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02186-102",
+  "patient": "BraTS-GLI-02186",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02186-103",
+  "patient": "BraTS-GLI-02186",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02188-100",
+  "patient": "BraTS-GLI-02188",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02188-101",
+  "patient": "BraTS-GLI-02188",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02191-100",
+  "patient": "BraTS-GLI-02191",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02191-101",
+  "patient": "BraTS-GLI-02191",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02192-100",
+  "patient": "BraTS-GLI-02192",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02192-101",
+  "patient": "BraTS-GLI-02192",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02192-102",
+  "patient": "BraTS-GLI-02192",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02192-103",
+  "patient": "BraTS-GLI-02192",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-100",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-101",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-102",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-103",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-104",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02193-105",
+  "patient": "BraTS-GLI-02193",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02195-100",
+  "patient": "BraTS-GLI-02195",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02195-101",
+  "patient": "BraTS-GLI-02195",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-100",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-101",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-102",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-103",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-104",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-105",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02196-106",
+  "patient": "BraTS-GLI-02196",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02197-100",
+  "patient": "BraTS-GLI-02197",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02197-101",
+  "patient": "BraTS-GLI-02197",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02198-100",
+  "patient": "BraTS-GLI-02198",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02198-101",
+  "patient": "BraTS-GLI-02198",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02198-102",
+  "patient": "BraTS-GLI-02198",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02198-103",
+  "patient": "BraTS-GLI-02198",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02198-104",
+  "patient": "BraTS-GLI-02198",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02199-100",
+  "patient": "BraTS-GLI-02199",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02199-101",
+  "patient": "BraTS-GLI-02199",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02199-102",
+  "patient": "BraTS-GLI-02199",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02199-103",
+  "patient": "BraTS-GLI-02199",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02199-104",
+  "patient": "BraTS-GLI-02199",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02204-100",
+  "patient": "BraTS-GLI-02204",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02204-101",
+  "patient": "BraTS-GLI-02204",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02204-102",
+  "patient": "BraTS-GLI-02204",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02204-103",
+  "patient": "BraTS-GLI-02204",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02204-104",
+  "patient": "BraTS-GLI-02204",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-100",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-101",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-102",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-103",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-104",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02205-105",
+  "patient": "BraTS-GLI-02205",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02206-100",
+  "patient": "BraTS-GLI-02206",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02206-101",
+  "patient": "BraTS-GLI-02206",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02206-102",
+  "patient": "BraTS-GLI-02206",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02206-103",
+  "patient": "BraTS-GLI-02206",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02206-104",
+  "patient": "BraTS-GLI-02206",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02207-100",
+  "patient": "BraTS-GLI-02207",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02207-101",
+  "patient": "BraTS-GLI-02207",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02208-100",
+  "patient": "BraTS-GLI-02208",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02208-101",
+  "patient": "BraTS-GLI-02208",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02208-102",
+  "patient": "BraTS-GLI-02208",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02209-100",
+  "patient": "BraTS-GLI-02209",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02209-101",
+  "patient": "BraTS-GLI-02209",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02209-102",
+  "patient": "BraTS-GLI-02209",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02209-103",
+  "patient": "BraTS-GLI-02209",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02209-104",
+  "patient": "BraTS-GLI-02209",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02211-100",
+  "patient": "BraTS-GLI-02211",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02215-100",
+  "patient": "BraTS-GLI-02215",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02215-101",
+  "patient": "BraTS-GLI-02215",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02215-102",
+  "patient": "BraTS-GLI-02215",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02215-103",
+  "patient": "BraTS-GLI-02215",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02216-100",
+  "patient": "BraTS-GLI-02216",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02216-101",
+  "patient": "BraTS-GLI-02216",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02216-102",
+  "patient": "BraTS-GLI-02216",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02216-103",
+  "patient": "BraTS-GLI-02216",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02216-104",
+  "patient": "BraTS-GLI-02216",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02217-100",
+  "patient": "BraTS-GLI-02217",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02217-101",
+  "patient": "BraTS-GLI-02217",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02217-102",
+  "patient": "BraTS-GLI-02217",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02217-103",
+  "patient": "BraTS-GLI-02217",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02217-104",
+  "patient": "BraTS-GLI-02217",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02218-100",
+  "patient": "BraTS-GLI-02218",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02218-101",
+  "patient": "BraTS-GLI-02218",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02218-102",
+  "patient": "BraTS-GLI-02218",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02218-103",
+  "patient": "BraTS-GLI-02218",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02218-104",
+  "patient": "BraTS-GLI-02218",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02219-100",
+  "patient": "BraTS-GLI-02219",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02219-101",
+  "patient": "BraTS-GLI-02219",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02219-102",
+  "patient": "BraTS-GLI-02219",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02219-103",
+  "patient": "BraTS-GLI-02219",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02220-100",
+  "patient": "BraTS-GLI-02220",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02220-101",
+  "patient": "BraTS-GLI-02220",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02220-102",
+  "patient": "BraTS-GLI-02220",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02221-100",
+  "patient": "BraTS-GLI-02221",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02221-101",
+  "patient": "BraTS-GLI-02221",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02221-102",
+  "patient": "BraTS-GLI-02221",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02221-103",
+  "patient": "BraTS-GLI-02221",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02222-100",
+  "patient": "BraTS-GLI-02222",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02223-100",
+  "patient": "BraTS-GLI-02223",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02224-100",
+  "patient": "BraTS-GLI-02224",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02225-100",
+  "patient": "BraTS-GLI-02225",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02225-101",
+  "patient": "BraTS-GLI-02225",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02226-100",
+  "patient": "BraTS-GLI-02226",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02226-101",
+  "patient": "BraTS-GLI-02226",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02227-100",
+  "patient": "BraTS-GLI-02227",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02227-101",
+  "patient": "BraTS-GLI-02227",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02228-100",
+  "patient": "BraTS-GLI-02228",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02229-100",
+  "patient": "BraTS-GLI-02229",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02230-100",
+  "patient": "BraTS-GLI-02230",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02230-101",
+  "patient": "BraTS-GLI-02230",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02230-102",
+  "patient": "BraTS-GLI-02230",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02236-100",
+  "patient": "BraTS-GLI-02236",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02236-101",
+  "patient": "BraTS-GLI-02236",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02236-102",
+  "patient": "BraTS-GLI-02236",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02236-103",
+  "patient": "BraTS-GLI-02236",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02237-100",
+  "patient": "BraTS-GLI-02237",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02237-101",
+  "patient": "BraTS-GLI-02237",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02237-102",
+  "patient": "BraTS-GLI-02237",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02238-100",
+  "patient": "BraTS-GLI-02238",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02238-101",
+  "patient": "BraTS-GLI-02238",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02238-102",
+  "patient": "BraTS-GLI-02238",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02238-103",
+  "patient": "BraTS-GLI-02238",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02239-100",
+  "patient": "BraTS-GLI-02239",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02239-101",
+  "patient": "BraTS-GLI-02239",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02239-102",
+  "patient": "BraTS-GLI-02239",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02239-103",
+  "patient": "BraTS-GLI-02239",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02240-100",
+  "patient": "BraTS-GLI-02240",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02240-101",
+  "patient": "BraTS-GLI-02240",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02241-100",
+  "patient": "BraTS-GLI-02241",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02241-101",
+  "patient": "BraTS-GLI-02241",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02241-102",
+  "patient": "BraTS-GLI-02241",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02242-100",
+  "patient": "BraTS-GLI-02242",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02242-101",
+  "patient": "BraTS-GLI-02242",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02242-102",
+  "patient": "BraTS-GLI-02242",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02242-103",
+  "patient": "BraTS-GLI-02242",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02242-104",
+  "patient": "BraTS-GLI-02242",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02243-100",
+  "patient": "BraTS-GLI-02243",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02243-101",
+  "patient": "BraTS-GLI-02243",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02244-100",
+  "patient": "BraTS-GLI-02244",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02244-101",
+  "patient": "BraTS-GLI-02244",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02244-102",
+  "patient": "BraTS-GLI-02244",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02244-103",
+  "patient": "BraTS-GLI-02244",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02244-104",
+  "patient": "BraTS-GLI-02244",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02245-100",
+  "patient": "BraTS-GLI-02245",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02245-101",
+  "patient": "BraTS-GLI-02245",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02245-102",
+  "patient": "BraTS-GLI-02245",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02245-103",
+  "patient": "BraTS-GLI-02245",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02245-104",
+  "patient": "BraTS-GLI-02245",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02246-100",
+  "patient": "BraTS-GLI-02246",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02246-101",
+  "patient": "BraTS-GLI-02246",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02247-100",
+  "patient": "BraTS-GLI-02247",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02247-101",
+  "patient": "BraTS-GLI-02247",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02247-102",
+  "patient": "BraTS-GLI-02247",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02247-103",
+  "patient": "BraTS-GLI-02247",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02247-104",
+  "patient": "BraTS-GLI-02247",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02248-100",
+  "patient": "BraTS-GLI-02248",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02248-101",
+  "patient": "BraTS-GLI-02248",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02248-102",
+  "patient": "BraTS-GLI-02248",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02248-103",
+  "patient": "BraTS-GLI-02248",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02248-104",
+  "patient": "BraTS-GLI-02248",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02249-100",
+  "patient": "BraTS-GLI-02249",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02249-101",
+  "patient": "BraTS-GLI-02249",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "Duke"
+ },
+ {
+  "name": "BraTS-GLI-02251-100",
+  "patient": "BraTS-GLI-02251",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02254-100",
+  "patient": "BraTS-GLI-02254",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02254-101",
+  "patient": "BraTS-GLI-02254",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02256-100",
+  "patient": "BraTS-GLI-02256",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02256-101",
+  "patient": "BraTS-GLI-02256",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02258-100",
+  "patient": "BraTS-GLI-02258",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02258-101",
+  "patient": "BraTS-GLI-02258",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02259-100",
+  "patient": "BraTS-GLI-02259",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02260-100",
+  "patient": "BraTS-GLI-02260",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02261-100",
+  "patient": "BraTS-GLI-02261",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02265-100",
+  "patient": "BraTS-GLI-02265",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02267-100",
+  "patient": "BraTS-GLI-02267",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02267-101",
+  "patient": "BraTS-GLI-02267",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02268-100",
+  "patient": "BraTS-GLI-02268",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02268-101",
+  "patient": "BraTS-GLI-02268",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02269-100",
+  "patient": "BraTS-GLI-02269",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02269-101",
+  "patient": "BraTS-GLI-02269",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02270-100",
+  "patient": "BraTS-GLI-02270",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02271-100",
+  "patient": "BraTS-GLI-02271",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02273-100",
+  "patient": "BraTS-GLI-02273",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02274-100",
+  "patient": "BraTS-GLI-02274",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02278-100",
+  "patient": "BraTS-GLI-02278",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02281-100",
+  "patient": "BraTS-GLI-02281",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02284-100",
+  "patient": "BraTS-GLI-02284",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02285-100",
+  "patient": "BraTS-GLI-02285",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02285-101",
+  "patient": "BraTS-GLI-02285",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02285-102",
+  "patient": "BraTS-GLI-02285",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02285-103",
+  "patient": "BraTS-GLI-02285",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02287-100",
+  "patient": "BraTS-GLI-02287",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02287-101",
+  "patient": "BraTS-GLI-02287",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02288-100",
+  "patient": "BraTS-GLI-02288",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02289-100",
+  "patient": "BraTS-GLI-02289",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02289-101",
+  "patient": "BraTS-GLI-02289",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02289-102",
+  "patient": "BraTS-GLI-02289",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02290-100",
+  "patient": "BraTS-GLI-02290",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02290-101",
+  "patient": "BraTS-GLI-02290",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02290-102",
+  "patient": "BraTS-GLI-02290",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02292-100",
+  "patient": "BraTS-GLI-02292",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02300-100",
+  "patient": "BraTS-GLI-02300",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02300-101",
+  "patient": "BraTS-GLI-02300",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02300-102",
+  "patient": "BraTS-GLI-02300",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02302-100",
+  "patient": "BraTS-GLI-02302",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02303-100",
+  "patient": "BraTS-GLI-02303",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02303-101",
+  "patient": "BraTS-GLI-02303",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02303-102",
+  "patient": "BraTS-GLI-02303",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02303-103",
+  "patient": "BraTS-GLI-02303",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02306-100",
+  "patient": "BraTS-GLI-02306",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02307-100",
+  "patient": "BraTS-GLI-02307",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02307-101",
+  "patient": "BraTS-GLI-02307",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02307-102",
+  "patient": "BraTS-GLI-02307",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02314-100",
+  "patient": "BraTS-GLI-02314",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02315-100",
+  "patient": "BraTS-GLI-02315",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02317-100",
+  "patient": "BraTS-GLI-02317",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02318-100",
+  "patient": "BraTS-GLI-02318",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02319-100",
+  "patient": "BraTS-GLI-02319",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02326-100",
+  "patient": "BraTS-GLI-02326",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02327-100",
+  "patient": "BraTS-GLI-02327",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02329-100",
+  "patient": "BraTS-GLI-02329",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02330-100",
+  "patient": "BraTS-GLI-02330",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02331-100",
+  "patient": "BraTS-GLI-02331",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02332-100",
+  "patient": "BraTS-GLI-02332",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02333-100",
+  "patient": "BraTS-GLI-02333",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02334-100",
+  "patient": "BraTS-GLI-02334",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02335-100",
+  "patient": "BraTS-GLI-02335",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02335-101",
+  "patient": "BraTS-GLI-02335",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02336-100",
+  "patient": "BraTS-GLI-02336",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02337-100",
+  "patient": "BraTS-GLI-02337",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02338-100",
+  "patient": "BraTS-GLI-02338",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02339-100",
+  "patient": "BraTS-GLI-02339",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02340-100",
+  "patient": "BraTS-GLI-02340",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02341-100",
+  "patient": "BraTS-GLI-02341",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02342-100",
+  "patient": "BraTS-GLI-02342",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02343-100",
+  "patient": "BraTS-GLI-02343",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02344-100",
+  "patient": "BraTS-GLI-02344",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02345-100",
+  "patient": "BraTS-GLI-02345",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02346-100",
+  "patient": "BraTS-GLI-02346",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02347-100",
+  "patient": "BraTS-GLI-02347",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02348-100",
+  "patient": "BraTS-GLI-02348",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02352-100",
+  "patient": "BraTS-GLI-02352",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02354-100",
+  "patient": "BraTS-GLI-02354",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02355-100",
+  "patient": "BraTS-GLI-02355",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02358-100",
+  "patient": "BraTS-GLI-02358",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02358-101",
+  "patient": "BraTS-GLI-02358",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02360-100",
+  "patient": "BraTS-GLI-02360",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02361-100",
+  "patient": "BraTS-GLI-02361",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02362-100",
+  "patient": "BraTS-GLI-02362",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02363-100",
+  "patient": "BraTS-GLI-02363",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02365-100",
+  "patient": "BraTS-GLI-02365",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02368-100",
+  "patient": "BraTS-GLI-02368",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02369-100",
+  "patient": "BraTS-GLI-02369",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02372-100",
+  "patient": "BraTS-GLI-02372",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02375-100",
+  "patient": "BraTS-GLI-02375",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02375-101",
+  "patient": "BraTS-GLI-02375",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02377-100",
+  "patient": "BraTS-GLI-02377",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02378-100",
+  "patient": "BraTS-GLI-02378",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02378-101",
+  "patient": "BraTS-GLI-02378",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02378-102",
+  "patient": "BraTS-GLI-02378",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02379-100",
+  "patient": "BraTS-GLI-02379",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02379-101",
+  "patient": "BraTS-GLI-02379",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02380-100",
+  "patient": "BraTS-GLI-02380",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02381-100",
+  "patient": "BraTS-GLI-02381",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02382-100",
+  "patient": "BraTS-GLI-02382",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02383-100",
+  "patient": "BraTS-GLI-02383",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02384-100",
+  "patient": "BraTS-GLI-02384",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02385-100",
+  "patient": "BraTS-GLI-02385",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02386-100",
+  "patient": "BraTS-GLI-02386",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02387-100",
+  "patient": "BraTS-GLI-02387",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02388-100",
+  "patient": "BraTS-GLI-02388",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02388-101",
+  "patient": "BraTS-GLI-02388",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02389-100",
+  "patient": "BraTS-GLI-02389",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02390-100",
+  "patient": "BraTS-GLI-02390",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02390-101",
+  "patient": "BraTS-GLI-02390",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02390-102",
+  "patient": "BraTS-GLI-02390",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02393-100",
+  "patient": "BraTS-GLI-02393",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02394-100",
+  "patient": "BraTS-GLI-02394",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02403-100",
+  "patient": "BraTS-GLI-02403",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02498-100",
+  "patient": "BraTS-GLI-02498",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02498-101",
+  "patient": "BraTS-GLI-02498",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02498-102",
+  "patient": "BraTS-GLI-02498",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-100",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-101",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-102",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-103",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-104",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02514-105",
+  "patient": "BraTS-GLI-02514",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02515-100",
+  "patient": "BraTS-GLI-02515",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02515-101",
+  "patient": "BraTS-GLI-02515",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02517-100",
+  "patient": "BraTS-GLI-02517",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02517-101",
+  "patient": "BraTS-GLI-02517",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02518-100",
+  "patient": "BraTS-GLI-02518",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02518-101",
+  "patient": "BraTS-GLI-02518",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02518-102",
+  "patient": "BraTS-GLI-02518",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02518-103",
+  "patient": "BraTS-GLI-02518",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02520-100",
+  "patient": "BraTS-GLI-02520",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02520-101",
+  "patient": "BraTS-GLI-02520",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02520-102",
+  "patient": "BraTS-GLI-02520",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02520-103",
+  "patient": "BraTS-GLI-02520",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02520-104",
+  "patient": "BraTS-GLI-02520",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-100",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-101",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-102",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-103",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-104",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02524-105",
+  "patient": "BraTS-GLI-02524",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02531-100",
+  "patient": "BraTS-GLI-02531",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02546-100",
+  "patient": "BraTS-GLI-02546",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02547-100",
+  "patient": "BraTS-GLI-02547",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02547-101",
+  "patient": "BraTS-GLI-02547",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02547-102",
+  "patient": "BraTS-GLI-02547",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02548-100",
+  "patient": "BraTS-GLI-02548",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02548-101",
+  "patient": "BraTS-GLI-02548",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02548-102",
+  "patient": "BraTS-GLI-02548",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02549-100",
+  "patient": "BraTS-GLI-02549",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02549-101",
+  "patient": "BraTS-GLI-02549",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02549-102",
+  "patient": "BraTS-GLI-02549",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02552-100",
+  "patient": "BraTS-GLI-02552",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02553-100",
+  "patient": "BraTS-GLI-02553",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02553-101",
+  "patient": "BraTS-GLI-02553",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02556-100",
+  "patient": "BraTS-GLI-02556",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02556-101",
+  "patient": "BraTS-GLI-02556",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02558-100",
+  "patient": "BraTS-GLI-02558",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02558-101",
+  "patient": "BraTS-GLI-02558",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02561-100",
+  "patient": "BraTS-GLI-02561",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02561-101",
+  "patient": "BraTS-GLI-02561",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02598-100",
+  "patient": "BraTS-GLI-02598",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02598-101",
+  "patient": "BraTS-GLI-02598",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02598-102",
+  "patient": "BraTS-GLI-02598",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02599-100",
+  "patient": "BraTS-GLI-02599",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02602-100",
+  "patient": "BraTS-GLI-02602",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02605-100",
+  "patient": "BraTS-GLI-02605",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-100",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-101",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-102",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-103",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-104",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02608-105",
+  "patient": "BraTS-GLI-02608",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02609-100",
+  "patient": "BraTS-GLI-02609",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02609-101",
+  "patient": "BraTS-GLI-02609",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02609-102",
+  "patient": "BraTS-GLI-02609",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02609-103",
+  "patient": "BraTS-GLI-02609",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02609-104",
+  "patient": "BraTS-GLI-02609",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02610-100",
+  "patient": "BraTS-GLI-02610",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02610-101",
+  "patient": "BraTS-GLI-02610",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02610-102",
+  "patient": "BraTS-GLI-02610",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02623-100",
+  "patient": "BraTS-GLI-02623",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02623-101",
+  "patient": "BraTS-GLI-02623",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02623-102",
+  "patient": "BraTS-GLI-02623",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02632-100",
+  "patient": "BraTS-GLI-02632",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02632-101",
+  "patient": "BraTS-GLI-02632",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02632-102",
+  "patient": "BraTS-GLI-02632",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02632-103",
+  "patient": "BraTS-GLI-02632",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02632-104",
+  "patient": "BraTS-GLI-02632",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02633-100",
+  "patient": "BraTS-GLI-02633",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02635-100",
+  "patient": "BraTS-GLI-02635",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02635-101",
+  "patient": "BraTS-GLI-02635",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02636-100",
+  "patient": "BraTS-GLI-02636",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02637-100",
+  "patient": "BraTS-GLI-02637",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02637-101",
+  "patient": "BraTS-GLI-02637",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02638-100",
+  "patient": "BraTS-GLI-02638",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02638-101",
+  "patient": "BraTS-GLI-02638",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "Missouri"
+ },
+ {
+  "name": "BraTS-GLI-02647-100",
+  "patient": "BraTS-GLI-02647",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02648-100",
+  "patient": "BraTS-GLI-02648",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02649-100",
+  "patient": "BraTS-GLI-02649",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02650-100",
+  "patient": "BraTS-GLI-02650",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02651-100",
+  "patient": "BraTS-GLI-02651",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02652-100",
+  "patient": "BraTS-GLI-02652",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02653-100",
+  "patient": "BraTS-GLI-02653",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02654-100",
+  "patient": "BraTS-GLI-02654",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02655-100",
+  "patient": "BraTS-GLI-02655",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02656-100",
+  "patient": "BraTS-GLI-02656",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02657-100",
+  "patient": "BraTS-GLI-02657",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02658-100",
+  "patient": "BraTS-GLI-02658",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02659-100",
+  "patient": "BraTS-GLI-02659",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02660-100",
+  "patient": "BraTS-GLI-02660",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02661-100",
+  "patient": "BraTS-GLI-02661",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02662-100",
+  "patient": "BraTS-GLI-02662",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02663-100",
+  "patient": "BraTS-GLI-02663",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02664-100",
+  "patient": "BraTS-GLI-02664",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02665-100",
+  "patient": "BraTS-GLI-02665",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02666-100",
+  "patient": "BraTS-GLI-02666",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02675-100",
+  "patient": "BraTS-GLI-02675",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02685-100",
+  "patient": "BraTS-GLI-02685",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02688-100",
+  "patient": "BraTS-GLI-02688",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02689-100",
+  "patient": "BraTS-GLI-02689",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02693-100",
+  "patient": "BraTS-GLI-02693",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02694-100",
+  "patient": "BraTS-GLI-02694",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02698-100",
+  "patient": "BraTS-GLI-02698",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02699-100",
+  "patient": "BraTS-GLI-02699",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02701-100",
+  "patient": "BraTS-GLI-02701",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02708-100",
+  "patient": "BraTS-GLI-02708",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02709-100",
+  "patient": "BraTS-GLI-02709",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02710-100",
+  "patient": "BraTS-GLI-02710",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02717-100",
+  "patient": "BraTS-GLI-02717",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02718-100",
+  "patient": "BraTS-GLI-02718",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02719-100",
+  "patient": "BraTS-GLI-02719",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02720-100",
+  "patient": "BraTS-GLI-02720",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02721-100",
+  "patient": "BraTS-GLI-02721",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02722-100",
+  "patient": "BraTS-GLI-02722",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02723-100",
+  "patient": "BraTS-GLI-02723",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02724-100",
+  "patient": "BraTS-GLI-02724",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02725-100",
+  "patient": "BraTS-GLI-02725",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02726-100",
+  "patient": "BraTS-GLI-02726",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02727-100",
+  "patient": "BraTS-GLI-02727",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSD"
+ },
+ {
+  "name": "BraTS-GLI-02735-100",
+  "patient": "BraTS-GLI-02735",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02735-101",
+  "patient": "BraTS-GLI-02735",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02736-100",
+  "patient": "BraTS-GLI-02736",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02736-101",
+  "patient": "BraTS-GLI-02736",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02737-100",
+  "patient": "BraTS-GLI-02737",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02737-101",
+  "patient": "BraTS-GLI-02737",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02739-100",
+  "patient": "BraTS-GLI-02739",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02739-101",
+  "patient": "BraTS-GLI-02739",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02742-100",
+  "patient": "BraTS-GLI-02742",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02742-101",
+  "patient": "BraTS-GLI-02742",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02744-100",
+  "patient": "BraTS-GLI-02744",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02744-101",
+  "patient": "BraTS-GLI-02744",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02746-100",
+  "patient": "BraTS-GLI-02746",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02746-101",
+  "patient": "BraTS-GLI-02746",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02748-100",
+  "patient": "BraTS-GLI-02748",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02748-101",
+  "patient": "BraTS-GLI-02748",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02754-100",
+  "patient": "BraTS-GLI-02754",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02754-101",
+  "patient": "BraTS-GLI-02754",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02755-100",
+  "patient": "BraTS-GLI-02755",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02755-101",
+  "patient": "BraTS-GLI-02755",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02756-100",
+  "patient": "BraTS-GLI-02756",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02756-101",
+  "patient": "BraTS-GLI-02756",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02758-100",
+  "patient": "BraTS-GLI-02758",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02758-101",
+  "patient": "BraTS-GLI-02758",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02759-100",
+  "patient": "BraTS-GLI-02759",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02759-101",
+  "patient": "BraTS-GLI-02759",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02760-100",
+  "patient": "BraTS-GLI-02760",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02760-101",
+  "patient": "BraTS-GLI-02760",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02763-100",
+  "patient": "BraTS-GLI-02763",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02763-101",
+  "patient": "BraTS-GLI-02763",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02764-100",
+  "patient": "BraTS-GLI-02764",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02764-101",
+  "patient": "BraTS-GLI-02764",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02765-100",
+  "patient": "BraTS-GLI-02765",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02765-101",
+  "patient": "BraTS-GLI-02765",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02766-100",
+  "patient": "BraTS-GLI-02766",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02766-101",
+  "patient": "BraTS-GLI-02766",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02768-100",
+  "patient": "BraTS-GLI-02768",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02768-101",
+  "patient": "BraTS-GLI-02768",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02772-100",
+  "patient": "BraTS-GLI-02772",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02772-101",
+  "patient": "BraTS-GLI-02772",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02773-100",
+  "patient": "BraTS-GLI-02773",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02773-101",
+  "patient": "BraTS-GLI-02773",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02775-100",
+  "patient": "BraTS-GLI-02775",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02775-101",
+  "patient": "BraTS-GLI-02775",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02776-100",
+  "patient": "BraTS-GLI-02776",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02776-101",
+  "patient": "BraTS-GLI-02776",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02778-100",
+  "patient": "BraTS-GLI-02778",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02778-101",
+  "patient": "BraTS-GLI-02778",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02779-100",
+  "patient": "BraTS-GLI-02779",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02779-101",
+  "patient": "BraTS-GLI-02779",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02780-100",
+  "patient": "BraTS-GLI-02780",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02780-101",
+  "patient": "BraTS-GLI-02780",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02782-100",
+  "patient": "BraTS-GLI-02782",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02782-101",
+  "patient": "BraTS-GLI-02782",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02786-100",
+  "patient": "BraTS-GLI-02786",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02786-101",
+  "patient": "BraTS-GLI-02786",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02787-100",
+  "patient": "BraTS-GLI-02787",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02787-101",
+  "patient": "BraTS-GLI-02787",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02789-100",
+  "patient": "BraTS-GLI-02789",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02789-101",
+  "patient": "BraTS-GLI-02789",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02790-100",
+  "patient": "BraTS-GLI-02790",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02790-101",
+  "patient": "BraTS-GLI-02790",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02792-100",
+  "patient": "BraTS-GLI-02792",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02792-101",
+  "patient": "BraTS-GLI-02792",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02795-100",
+  "patient": "BraTS-GLI-02795",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02795-101",
+  "patient": "BraTS-GLI-02795",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02798-100",
+  "patient": "BraTS-GLI-02798",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02798-101",
+  "patient": "BraTS-GLI-02798",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02800-100",
+  "patient": "BraTS-GLI-02800",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02800-101",
+  "patient": "BraTS-GLI-02800",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02803-100",
+  "patient": "BraTS-GLI-02803",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02803-101",
+  "patient": "BraTS-GLI-02803",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02806-100",
+  "patient": "BraTS-GLI-02806",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02806-101",
+  "patient": "BraTS-GLI-02806",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02808-100",
+  "patient": "BraTS-GLI-02808",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02808-101",
+  "patient": "BraTS-GLI-02808",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02813-100",
+  "patient": "BraTS-GLI-02813",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02813-101",
+  "patient": "BraTS-GLI-02813",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02816-100",
+  "patient": "BraTS-GLI-02816",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02816-101",
+  "patient": "BraTS-GLI-02816",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02817-100",
+  "patient": "BraTS-GLI-02817",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02817-101",
+  "patient": "BraTS-GLI-02817",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02818-100",
+  "patient": "BraTS-GLI-02818",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02818-101",
+  "patient": "BraTS-GLI-02818",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02819-100",
+  "patient": "BraTS-GLI-02819",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02819-101",
+  "patient": "BraTS-GLI-02819",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02820-100",
+  "patient": "BraTS-GLI-02820",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02820-101",
+  "patient": "BraTS-GLI-02820",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02822-100",
+  "patient": "BraTS-GLI-02822",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02822-101",
+  "patient": "BraTS-GLI-02822",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02823-100",
+  "patient": "BraTS-GLI-02823",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02823-101",
+  "patient": "BraTS-GLI-02823",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02824-100",
+  "patient": "BraTS-GLI-02824",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02824-101",
+  "patient": "BraTS-GLI-02824",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02826-100",
+  "patient": "BraTS-GLI-02826",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02826-101",
+  "patient": "BraTS-GLI-02826",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02830-100",
+  "patient": "BraTS-GLI-02830",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02830-101",
+  "patient": "BraTS-GLI-02830",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02832-100",
+  "patient": "BraTS-GLI-02832",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02832-101",
+  "patient": "BraTS-GLI-02832",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02833-100",
+  "patient": "BraTS-GLI-02833",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02833-101",
+  "patient": "BraTS-GLI-02833",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02834-100",
+  "patient": "BraTS-GLI-02834",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02834-101",
+  "patient": "BraTS-GLI-02834",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02836-100",
+  "patient": "BraTS-GLI-02836",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02836-101",
+  "patient": "BraTS-GLI-02836",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02838-100",
+  "patient": "BraTS-GLI-02838",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02838-101",
+  "patient": "BraTS-GLI-02838",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02839-100",
+  "patient": "BraTS-GLI-02839",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02839-101",
+  "patient": "BraTS-GLI-02839",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02842-100",
+  "patient": "BraTS-GLI-02842",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02842-101",
+  "patient": "BraTS-GLI-02842",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02843-100",
+  "patient": "BraTS-GLI-02843",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02843-101",
+  "patient": "BraTS-GLI-02843",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02844-100",
+  "patient": "BraTS-GLI-02844",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02844-101",
+  "patient": "BraTS-GLI-02844",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02846-100",
+  "patient": "BraTS-GLI-02846",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02846-101",
+  "patient": "BraTS-GLI-02846",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02848-100",
+  "patient": "BraTS-GLI-02848",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02848-101",
+  "patient": "BraTS-GLI-02848",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02849-100",
+  "patient": "BraTS-GLI-02849",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02849-101",
+  "patient": "BraTS-GLI-02849",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02851-100",
+  "patient": "BraTS-GLI-02851",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02851-101",
+  "patient": "BraTS-GLI-02851",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02852-100",
+  "patient": "BraTS-GLI-02852",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02852-101",
+  "patient": "BraTS-GLI-02852",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02854-100",
+  "patient": "BraTS-GLI-02854",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02854-101",
+  "patient": "BraTS-GLI-02854",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02855-100",
+  "patient": "BraTS-GLI-02855",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02855-101",
+  "patient": "BraTS-GLI-02855",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02856-100",
+  "patient": "BraTS-GLI-02856",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02856-101",
+  "patient": "BraTS-GLI-02856",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02858-100",
+  "patient": "BraTS-GLI-02858",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02858-101",
+  "patient": "BraTS-GLI-02858",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02859-100",
+  "patient": "BraTS-GLI-02859",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02859-101",
+  "patient": "BraTS-GLI-02859",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02860-100",
+  "patient": "BraTS-GLI-02860",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02860-101",
+  "patient": "BraTS-GLI-02860",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02861-100",
+  "patient": "BraTS-GLI-02861",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02861-101",
+  "patient": "BraTS-GLI-02861",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02862-100",
+  "patient": "BraTS-GLI-02862",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02862-101",
+  "patient": "BraTS-GLI-02862",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02863-100",
+  "patient": "BraTS-GLI-02863",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02863-101",
+  "patient": "BraTS-GLI-02863",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02865-100",
+  "patient": "BraTS-GLI-02865",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02865-101",
+  "patient": "BraTS-GLI-02865",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02866-100",
+  "patient": "BraTS-GLI-02866",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02866-101",
+  "patient": "BraTS-GLI-02866",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02867-100",
+  "patient": "BraTS-GLI-02867",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02867-101",
+  "patient": "BraTS-GLI-02867",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02868-100",
+  "patient": "BraTS-GLI-02868",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02868-101",
+  "patient": "BraTS-GLI-02868",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02869-100",
+  "patient": "BraTS-GLI-02869",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02869-101",
+  "patient": "BraTS-GLI-02869",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02870-100",
+  "patient": "BraTS-GLI-02870",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02870-101",
+  "patient": "BraTS-GLI-02870",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02871-100",
+  "patient": "BraTS-GLI-02871",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02871-101",
+  "patient": "BraTS-GLI-02871",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02873-100",
+  "patient": "BraTS-GLI-02873",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02873-101",
+  "patient": "BraTS-GLI-02873",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02874-100",
+  "patient": "BraTS-GLI-02874",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02874-101",
+  "patient": "BraTS-GLI-02874",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02875-100",
+  "patient": "BraTS-GLI-02875",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02875-101",
+  "patient": "BraTS-GLI-02875",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02877-100",
+  "patient": "BraTS-GLI-02877",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02877-101",
+  "patient": "BraTS-GLI-02877",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02878-100",
+  "patient": "BraTS-GLI-02878",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02878-101",
+  "patient": "BraTS-GLI-02878",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02879-100",
+  "patient": "BraTS-GLI-02879",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02879-101",
+  "patient": "BraTS-GLI-02879",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02881-100",
+  "patient": "BraTS-GLI-02881",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02881-101",
+  "patient": "BraTS-GLI-02881",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02882-100",
+  "patient": "BraTS-GLI-02882",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02882-101",
+  "patient": "BraTS-GLI-02882",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02883-100",
+  "patient": "BraTS-GLI-02883",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02883-101",
+  "patient": "BraTS-GLI-02883",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02886-100",
+  "patient": "BraTS-GLI-02886",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02886-101",
+  "patient": "BraTS-GLI-02886",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02887-100",
+  "patient": "BraTS-GLI-02887",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02887-101",
+  "patient": "BraTS-GLI-02887",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02888-100",
+  "patient": "BraTS-GLI-02888",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02888-101",
+  "patient": "BraTS-GLI-02888",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02889-100",
+  "patient": "BraTS-GLI-02889",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02889-101",
+  "patient": "BraTS-GLI-02889",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02890-100",
+  "patient": "BraTS-GLI-02890",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02890-101",
+  "patient": "BraTS-GLI-02890",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02891-100",
+  "patient": "BraTS-GLI-02891",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02891-101",
+  "patient": "BraTS-GLI-02891",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02892-100",
+  "patient": "BraTS-GLI-02892",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02892-101",
+  "patient": "BraTS-GLI-02892",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02893-100",
+  "patient": "BraTS-GLI-02893",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02893-101",
+  "patient": "BraTS-GLI-02893",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02895-100",
+  "patient": "BraTS-GLI-02895",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02895-101",
+  "patient": "BraTS-GLI-02895",
+  "subset": "val",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02896-100",
+  "patient": "BraTS-GLI-02896",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02896-101",
+  "patient": "BraTS-GLI-02896",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02897-100",
+  "patient": "BraTS-GLI-02897",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02897-101",
+  "patient": "BraTS-GLI-02897",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02899-100",
+  "patient": "BraTS-GLI-02899",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02899-101",
+  "patient": "BraTS-GLI-02899",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02900-100",
+  "patient": "BraTS-GLI-02900",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02900-101",
+  "patient": "BraTS-GLI-02900",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02901-100",
+  "patient": "BraTS-GLI-02901",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02901-101",
+  "patient": "BraTS-GLI-02901",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02902-100",
+  "patient": "BraTS-GLI-02902",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02902-101",
+  "patient": "BraTS-GLI-02902",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02903-100",
+  "patient": "BraTS-GLI-02903",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02903-101",
+  "patient": "BraTS-GLI-02903",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02904-100",
+  "patient": "BraTS-GLI-02904",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02904-101",
+  "patient": "BraTS-GLI-02904",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02905-100",
+  "patient": "BraTS-GLI-02905",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02905-101",
+  "patient": "BraTS-GLI-02905",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02907-100",
+  "patient": "BraTS-GLI-02907",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02907-101",
+  "patient": "BraTS-GLI-02907",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02909-100",
+  "patient": "BraTS-GLI-02909",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02909-101",
+  "patient": "BraTS-GLI-02909",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02910-100",
+  "patient": "BraTS-GLI-02910",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02910-101",
+  "patient": "BraTS-GLI-02910",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02911-100",
+  "patient": "BraTS-GLI-02911",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02911-101",
+  "patient": "BraTS-GLI-02911",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02915-100",
+  "patient": "BraTS-GLI-02915",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02915-101",
+  "patient": "BraTS-GLI-02915",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02916-100",
+  "patient": "BraTS-GLI-02916",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02916-101",
+  "patient": "BraTS-GLI-02916",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02917-100",
+  "patient": "BraTS-GLI-02917",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02917-101",
+  "patient": "BraTS-GLI-02917",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02918-100",
+  "patient": "BraTS-GLI-02918",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02918-101",
+  "patient": "BraTS-GLI-02918",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02919-100",
+  "patient": "BraTS-GLI-02919",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02919-101",
+  "patient": "BraTS-GLI-02919",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02922-100",
+  "patient": "BraTS-GLI-02922",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02922-101",
+  "patient": "BraTS-GLI-02922",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02923-100",
+  "patient": "BraTS-GLI-02923",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02923-101",
+  "patient": "BraTS-GLI-02923",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02925-100",
+  "patient": "BraTS-GLI-02925",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02925-101",
+  "patient": "BraTS-GLI-02925",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02926-100",
+  "patient": "BraTS-GLI-02926",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02926-101",
+  "patient": "BraTS-GLI-02926",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02927-100",
+  "patient": "BraTS-GLI-02927",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02927-101",
+  "patient": "BraTS-GLI-02927",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02928-100",
+  "patient": "BraTS-GLI-02928",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02928-101",
+  "patient": "BraTS-GLI-02928",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02932-100",
+  "patient": "BraTS-GLI-02932",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02932-101",
+  "patient": "BraTS-GLI-02932",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02933-100",
+  "patient": "BraTS-GLI-02933",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02933-101",
+  "patient": "BraTS-GLI-02933",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02934-100",
+  "patient": "BraTS-GLI-02934",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02934-101",
+  "patient": "BraTS-GLI-02934",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02937-100",
+  "patient": "BraTS-GLI-02937",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02937-101",
+  "patient": "BraTS-GLI-02937",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02938-100",
+  "patient": "BraTS-GLI-02938",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02938-101",
+  "patient": "BraTS-GLI-02938",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02941-100",
+  "patient": "BraTS-GLI-02941",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02941-101",
+  "patient": "BraTS-GLI-02941",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02943-100",
+  "patient": "BraTS-GLI-02943",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02943-101",
+  "patient": "BraTS-GLI-02943",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02944-100",
+  "patient": "BraTS-GLI-02944",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02944-101",
+  "patient": "BraTS-GLI-02944",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02946-100",
+  "patient": "BraTS-GLI-02946",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02946-101",
+  "patient": "BraTS-GLI-02946",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02947-100",
+  "patient": "BraTS-GLI-02947",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02947-101",
+  "patient": "BraTS-GLI-02947",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02949-100",
+  "patient": "BraTS-GLI-02949",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02949-101",
+  "patient": "BraTS-GLI-02949",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02950-100",
+  "patient": "BraTS-GLI-02950",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02950-101",
+  "patient": "BraTS-GLI-02950",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02952-100",
+  "patient": "BraTS-GLI-02952",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02952-101",
+  "patient": "BraTS-GLI-02952",
+  "subset": "val",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02953-100",
+  "patient": "BraTS-GLI-02953",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02953-101",
+  "patient": "BraTS-GLI-02953",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02954-100",
+  "patient": "BraTS-GLI-02954",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02954-101",
+  "patient": "BraTS-GLI-02954",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02955-100",
+  "patient": "BraTS-GLI-02955",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02955-101",
+  "patient": "BraTS-GLI-02955",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02957-100",
+  "patient": "BraTS-GLI-02957",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02957-101",
+  "patient": "BraTS-GLI-02957",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02958-100",
+  "patient": "BraTS-GLI-02958",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02958-101",
+  "patient": "BraTS-GLI-02958",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02960-100",
+  "patient": "BraTS-GLI-02960",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02960-101",
+  "patient": "BraTS-GLI-02960",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02961-100",
+  "patient": "BraTS-GLI-02961",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02961-101",
+  "patient": "BraTS-GLI-02961",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02962-100",
+  "patient": "BraTS-GLI-02962",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02962-101",
+  "patient": "BraTS-GLI-02962",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02967-100",
+  "patient": "BraTS-GLI-02967",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02967-101",
+  "patient": "BraTS-GLI-02967",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02969-100",
+  "patient": "BraTS-GLI-02969",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02969-101",
+  "patient": "BraTS-GLI-02969",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02970-100",
+  "patient": "BraTS-GLI-02970",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02970-101",
+  "patient": "BraTS-GLI-02970",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02972-100",
+  "patient": "BraTS-GLI-02972",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02972-101",
+  "patient": "BraTS-GLI-02972",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02976-100",
+  "patient": "BraTS-GLI-02976",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02976-101",
+  "patient": "BraTS-GLI-02976",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02977-100",
+  "patient": "BraTS-GLI-02977",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02977-101",
+  "patient": "BraTS-GLI-02977",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02980-100",
+  "patient": "BraTS-GLI-02980",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02980-101",
+  "patient": "BraTS-GLI-02980",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02981-100",
+  "patient": "BraTS-GLI-02981",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02981-101",
+  "patient": "BraTS-GLI-02981",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02982-100",
+  "patient": "BraTS-GLI-02982",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02982-101",
+  "patient": "BraTS-GLI-02982",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02985-100",
+  "patient": "BraTS-GLI-02985",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02985-101",
+  "patient": "BraTS-GLI-02985",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02987-100",
+  "patient": "BraTS-GLI-02987",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02987-101",
+  "patient": "BraTS-GLI-02987",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02988-100",
+  "patient": "BraTS-GLI-02988",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02988-101",
+  "patient": "BraTS-GLI-02988",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02989-100",
+  "patient": "BraTS-GLI-02989",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02989-101",
+  "patient": "BraTS-GLI-02989",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02991-100",
+  "patient": "BraTS-GLI-02991",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02991-101",
+  "patient": "BraTS-GLI-02991",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02992-100",
+  "patient": "BraTS-GLI-02992",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02992-101",
+  "patient": "BraTS-GLI-02992",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02993-100",
+  "patient": "BraTS-GLI-02993",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02993-101",
+  "patient": "BraTS-GLI-02993",
+  "subset": "test",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02994-100",
+  "patient": "BraTS-GLI-02994",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02994-101",
+  "patient": "BraTS-GLI-02994",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02995-100",
+  "patient": "BraTS-GLI-02995",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02995-101",
+  "patient": "BraTS-GLI-02995",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02996-100",
+  "patient": "BraTS-GLI-02996",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02996-101",
+  "patient": "BraTS-GLI-02996",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02997-100",
+  "patient": "BraTS-GLI-02997",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02997-101",
+  "patient": "BraTS-GLI-02997",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02999-100",
+  "patient": "BraTS-GLI-02999",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-02999-101",
+  "patient": "BraTS-GLI-02999",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03001-100",
+  "patient": "BraTS-GLI-03001",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03001-101",
+  "patient": "BraTS-GLI-03001",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03006-100",
+  "patient": "BraTS-GLI-03006",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03006-101",
+  "patient": "BraTS-GLI-03006",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03007-100",
+  "patient": "BraTS-GLI-03007",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03007-101",
+  "patient": "BraTS-GLI-03007",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03008-100",
+  "patient": "BraTS-GLI-03008",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03008-101",
+  "patient": "BraTS-GLI-03008",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03009-100",
+  "patient": "BraTS-GLI-03009",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03009-101",
+  "patient": "BraTS-GLI-03009",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03011-100",
+  "patient": "BraTS-GLI-03011",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03011-101",
+  "patient": "BraTS-GLI-03011",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03014-100",
+  "patient": "BraTS-GLI-03014",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03014-101",
+  "patient": "BraTS-GLI-03014",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03017-100",
+  "patient": "BraTS-GLI-03017",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03017-101",
+  "patient": "BraTS-GLI-03017",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03018-100",
+  "patient": "BraTS-GLI-03018",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03018-101",
+  "patient": "BraTS-GLI-03018",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03020-100",
+  "patient": "BraTS-GLI-03020",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03020-101",
+  "patient": "BraTS-GLI-03020",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03022-100",
+  "patient": "BraTS-GLI-03022",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03022-101",
+  "patient": "BraTS-GLI-03022",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03023-100",
+  "patient": "BraTS-GLI-03023",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03023-101",
+  "patient": "BraTS-GLI-03023",
+  "subset": "test",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03024-100",
+  "patient": "BraTS-GLI-03024",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03024-101",
+  "patient": "BraTS-GLI-03024",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03025-100",
+  "patient": "BraTS-GLI-03025",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03025-101",
+  "patient": "BraTS-GLI-03025",
+  "subset": "train",
+  "glioma": "Astrocytoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03030-100",
+  "patient": "BraTS-GLI-03030",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03030-101",
+  "patient": "BraTS-GLI-03030",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03031-100",
+  "patient": "BraTS-GLI-03031",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03031-101",
+  "patient": "BraTS-GLI-03031",
+  "subset": "train",
+  "glioma": "Oligodendroglioma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03032-100",
+  "patient": "BraTS-GLI-03032",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03032-101",
+  "patient": "BraTS-GLI-03032",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "UCSF"
+ },
+ {
+  "name": "BraTS-GLI-03049-100",
+  "patient": "BraTS-GLI-03049",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03049-101",
+  "patient": "BraTS-GLI-03049",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03050-100",
+  "patient": "BraTS-GLI-03050",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03050-101",
+  "patient": "BraTS-GLI-03050",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03050-102",
+  "patient": "BraTS-GLI-03050",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03051-100",
+  "patient": "BraTS-GLI-03051",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03051-101",
+  "patient": "BraTS-GLI-03051",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03051-102",
+  "patient": "BraTS-GLI-03051",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03052-100",
+  "patient": "BraTS-GLI-03052",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03052-101",
+  "patient": "BraTS-GLI-03052",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03052-102",
+  "patient": "BraTS-GLI-03052",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03053-100",
+  "patient": "BraTS-GLI-03053",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03053-101",
+  "patient": "BraTS-GLI-03053",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03053-102",
+  "patient": "BraTS-GLI-03053",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03054-100",
+  "patient": "BraTS-GLI-03054",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03054-101",
+  "patient": "BraTS-GLI-03054",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03054-102",
+  "patient": "BraTS-GLI-03054",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03055-100",
+  "patient": "BraTS-GLI-03055",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03056-100",
+  "patient": "BraTS-GLI-03056",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03056-101",
+  "patient": "BraTS-GLI-03056",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03059-100",
+  "patient": "BraTS-GLI-03059",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03059-101",
+  "patient": "BraTS-GLI-03059",
+  "subset": "test",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03060-100",
+  "patient": "BraTS-GLI-03060",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03060-101",
+  "patient": "BraTS-GLI-03060",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03060-102",
+  "patient": "BraTS-GLI-03060",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03061-100",
+  "patient": "BraTS-GLI-03061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03061-101",
+  "patient": "BraTS-GLI-03061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03061-102",
+  "patient": "BraTS-GLI-03061",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03062-100",
+  "patient": "BraTS-GLI-03062",
+  "subset": "train",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03063-100",
+  "patient": "BraTS-GLI-03063",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ },
+ {
+  "name": "BraTS-GLI-03064-100",
+  "patient": "BraTS-GLI-03064",
+  "subset": "val",
+  "glioma": "Glioblastoma",
+  "site": "Indiana"
+ }
+]

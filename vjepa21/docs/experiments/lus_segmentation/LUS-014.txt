@@ -1,0 +1,50 @@
+ID:            LUS-014
+Date:          2026-10-24
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130528, 1x H200, 16 CPU, 64 GB, time limit 2 h, runtime ~60 min (~3.9 min/epoch)
+Status:        finished
+
+GOAL
+  Literature recommendation #4: ultrasound-safe augmentation, identical for all frames of the clip.
+  One change vs LUS-012.
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012.
+
+MODEL
+  As LUS-012: V-JEPA 2.1 ViT-B/16 384 frozen, DPT-lite decoder (3.44M), layers 2/5/8/11.
+
+TRAINING
+  As LUS-012 + --aug (training only; vjepa_seg/data.py jitter_box / jitter_intensity):
+  random scale (x0.85-1.15) and shift (+-8% of the side) of the square crop box, applied to frames and masks
+  (outside the frame -> black); brightness +-0.1, contrast x0.8-1.2, gamma exp(+-0.25), same for the whole clip.
+  Horizontal flip as before. No noise, no vertical flip (reported harmful for ultrasound).
+
+RESULTS (best checkpoint)
+  Best epoch: 9 of 15
+  Macro Dice: val 0.550 | test 0.414   (macro IoU test 0.281, per-frame Dice test 0.462)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.490   0.403   0.625   1.000              42
+  spleen               0.273   0.424   0.201   0.826              68
+  liver                0.500   0.434   0.590   0.977              144
+  aline                0.046   0.372   0.025   0.099              28
+  bline                0.388   0.424   0.358   0.823              65
+  lung_atelectasis     0.361   0.358   0.364   0.864              97
+  lungslidingabsent    0.298   0.376   0.247   0.655              203
+  lungslidingpresent   0.630   0.638   0.623   0.958              254
+  pleural_effusion     0.742   0.739   0.744   0.981              46
+  Val per class: lung 0.571, spleen 0.562, liver 0.637, aline 0.475, bline 0.462, atelectasis 0.498,
+  sliding absent 0.540, sliding present 0.659, effusion 0.546.
+  Val curve: 0.278 0.381 0.445 0.480 0.517 0.502 0.515 0.520 0.535 0.550 0.514 0.550 0.547 0.540 0.544
+
+CONCLUSIONS
+  - Best v2 val so far: +0.034 vs LUS-012; test +0.005 (global), +0.022 (per-frame Dice). B-lines +0.11 test.
+  - Less overfitting: val stays at 0.54-0.55 in epochs 9-14 (LUS-012 drops to 0.49).
+  - A-line test failure (unseen Sonoscape domain) is not fixed by intensity/geometry jitter alone.
+  - Keep --aug in later runs.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_aug_130528/stage1/ ; log code/logs/zs_v2_c32_aug_130528.out
+  Local copy of metrics: outputs/perun/v2_c32_aug_130528/stage1/metrics.json

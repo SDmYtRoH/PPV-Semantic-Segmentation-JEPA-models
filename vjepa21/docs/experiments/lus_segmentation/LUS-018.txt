@@ -1,0 +1,47 @@
+ID:            LUS-018
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130590, 1x H200, 16 CPU, 64 GB, time limit 3 h, runtime ~80 min (~5.2 min/epoch)
+Status:        finished
+
+GOAL
+  Literature recommendation #5: higher input resolution (thin A/B-lines). 448 px instead of 384, together with
+  --aug; one change vs LUS-014.
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012 (train 6350 / val 1410 / test 1373 frames,
+  278 videos; see EXPERIMENTS.md "Data v2").
+
+MODEL
+  As LUS-012 (ViT-B/16 frozen, DPT-lite); input 448x448 -> 28x28 tokens per frame (RoPE handles the size),
+  decoder pyramid 112/56/28/14. GPU memory 5.4 GB.
+
+TRAINING
+  As LUS-014 (+ --aug) with --img_size 448; seed 0.
+  Model selection: best val macro Dice; that checkpoint is evaluated on val and test (centre frame).
+
+RESULTS (best checkpoint)
+  Best epoch: 11 of 15
+  Macro Dice: val 0.556 | test 0.414   (macro IoU test 0.281, per-frame Dice test 0.445)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.488   0.396   0.634   1.000              41
+  spleen               0.286   0.482   0.203   0.669              68
+  liver                0.510   0.495   0.525   0.966              104
+  aline                0.042   0.489   0.022   0.102              17
+  bline                0.365   0.354   0.378   0.839              110
+  lung_atelectasis     0.334   0.264   0.454   0.909              148
+  lungslidingabsent    0.334   0.366   0.308   0.682              274
+  lungslidingpresent   0.590   0.700   0.510   0.943              182
+  pleural_effusion     0.774   0.682   0.894   0.981              15
+  Val per class: lung 0.615, spleen 0.531, liver 0.632, aline 0.453, bline 0.458, lung_atelectasis 0.489, lungslidingabsent 0.573, lungslidingpresent 0.640, pleural_effusion 0.611
+  Val curve: 0.313 0.422 0.450 0.442 0.527 0.529 0.498 0.496 0.513 0.533 0.536 0.556 0.542 0.529 0.543
+
+CONCLUSIONS
+  - No gain from resolution: val 0.556 vs 0.550 (LUS-014), test 0.414 vs 0.414; A-lines unchanged (0.04 test,
+    0.45 val), B-lines test 0.37 vs 0.39. 1.35x slower. Keep 384.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_aug_448_130590/stage1/ ; log code/logs/zs_v2_c32_448_130590.out
+  Local copy of metrics: outputs/perun/v2_c32_aug_448_130590/stage1/metrics.json

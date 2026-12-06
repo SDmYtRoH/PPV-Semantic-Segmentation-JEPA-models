@@ -1,0 +1,51 @@
+ID:            LUS-013
+Date:          2026-10-24
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 130526, 1x H200, 16 CPU, 64 GB, time limit 2.5 h, runtime ~62 min (~4.0 min/epoch)
+Status:        finished
+
+GOAL
+  Literature recommendation #1 (docs/literature_vjepa_segmentation.md, cf. SimLVSeg): compute the loss on every
+  annotated frame inside the clip, not only the centre frame. One change vs LUS-012.
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012 (train 6350 / val 1410 / test 1373 frames).
+
+MODEL
+  As LUS-012: V-JEPA 2.1 ViT-B/16 384 frozen, DPT-lite decoder (3.44M), layers 2/5/8/11.
+  New: VJEPASeg.forward_multi decodes several temporal slots from one encoder pass.
+
+TRAINING
+  As LUS-012 (BCE + soft Dice, AdamW wd 1e-4, OneCycle lr 1e-3, 15 epochs, batch 8, hflip, bf16, seed 0)
+  + --extra_targets 2: per clip also the other annotated frames of the same video inside the clip (with clip 32
+  and labels every 10th frame: the frames at -10 and +10 when annotated), nearest first. Val/test unchanged
+  (centre frame only). GPU memory 7.5 GB (4.0 GB in LUS-012); epoch time unchanged (data loading dominates).
+
+RESULTS (best checkpoint)
+  Best epoch: 11 of 15
+  Macro Dice: val 0.511 | test 0.413   (macro IoU test 0.278, per-frame Dice test 0.418)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.467   0.402   0.558   0.978              48
+  spleen               0.251   0.597   0.159   0.636              43
+  liver                0.516   0.488   0.546   0.954              150
+  aline                0.028   0.470   0.014   0.071              25
+  bline                0.376   0.435   0.332   0.694              38
+  lung_atelectasis     0.375   0.523   0.292   0.924              59
+  lungslidingabsent    0.378   0.553   0.287   0.622              217
+  lungslidingpresent   0.613   0.722   0.532   0.946              194
+  pleural_effusion     0.713   0.645   0.797   0.885              46
+  Val per class: lung 0.614, spleen 0.519, liver 0.658, aline 0.357, bline 0.244, atelectasis 0.411,
+  sliding absent 0.510, sliding present 0.638, effusion 0.646.
+  Val curve: 0.323 0.436 0.470 0.450 0.506 0.487 0.459 0.492 0.501 0.509 0.500 0.511 0.494 0.492 0.489
+
+CONCLUSIONS
+  - No measurable gain: val -0.005, test +0.004 vs LUS-012, within single-seed noise. Faster start
+    (val 0.32 after epoch 0 vs 0.22) but the same plateau.
+  - Per class it shifts (B-lines +0.09, sliding absent +0.04, effusion -0.06, spleen -0.04), no clear pattern.
+  - Cheap (no extra time), can be kept, but it is not a lever on its own.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_mf2_130526/stage1/ ; log code/logs/zs_v2_c32_mf_130526.out
+  Local copy of metrics: outputs/perun/v2_c32_mf2_130526/stage1/metrics.json

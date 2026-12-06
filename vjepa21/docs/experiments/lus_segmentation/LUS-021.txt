@@ -1,0 +1,48 @@
+ID:            LUS-021
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN jobs f0 131209, f1 131212, f2 131215, f3 131218, f4 131221; each 1x H200, 16 CPU, 64 GB; runtime ~60 min per fold (all 5 in parallel)
+Status:        finished
+
+GOAL
+  5-fold CV of the ultrasound augmentation (LUS-014), compared fold by fold with LUS-020.
+
+DATA
+  Data v2 (frames_label_v2.csv, 278 videos, 9,133 annotated frames). 5-fold patient-level CV:
+  splits/patient_v2_cv5_fold<k>.json (vjepa_seg/make_split.py --group_by subject --folds 5): 107 subject groups split into 5
+  class-stratified folds (~20% of frames each, every class in >= 3 groups per fold); run k: test = fold k,
+  val = fold k+1 (mod 5), train = other 3 folds (~60%). No subject/session crosses subsets; every video is in test exactly once.
+  Clip 32, 384 px, crop as LUS-009.
+
+MODEL
+  V-JEPA 2.1 ViT-B/16 384 (vjepa2_1_vitb_dist_vitG_384.pt, ema_encoder), frozen; DPT-lite decoder (3.44M), layers 2/5/8/11.
+
+TRAINING
+  As LUS-020 + --aug (crop scale/shift, brightness/contrast/gamma per clip).
+  Model selection per fold: best val macro Dice (on that fold's val subset).
+
+RESULTS (best checkpoint of each fold)
+  Macro Dice (mean ± sd over 5 folds): val 0.510 ± 0.044 | test 0.485 ± 0.038
+  Test per-frame Dice 0.494 ± 0.027; macro IoU test 0.333 ± 0.028
+  Per fold test: [0.517, 0.493, 0.52, 0.467, 0.429]; val: [0.479, 0.582, 0.472, 0.508, 0.509]
+  Best epochs: [10, 11, 6, 14, 14]
+
+  Test Dice per class (mean ± sd over folds; per fold):
+  lung                 0.534 ± 0.097   [0.524, 0.662, 0.434, 0.598, 0.451]
+  spleen               0.373 ± 0.167   [0.331, 0.637, 0.404, 0.306, 0.188]
+  liver                0.570 ± 0.038   [0.635, 0.559, 0.554, 0.537, 0.566]
+  aline                0.330 ± 0.184   [0.47, 0.091, 0.555, 0.253, 0.281]
+  bline                0.408 ± 0.102   [0.439, 0.352, 0.567, 0.386, 0.298]
+  lung_atelectasis     0.392 ± 0.103   [0.484, 0.423, 0.368, 0.461, 0.225]
+  lungslidingabsent    0.493 ± 0.061   [0.584, 0.427, 0.501, 0.503, 0.447]
+  lungslidingpresent   0.684 ± 0.031   [0.715, 0.637, 0.672, 0.698, 0.698]
+  pleural_effusion     0.583 ± 0.111   [0.47, 0.65, 0.621, 0.462, 0.711]
+  Paired vs LUS-020: val +0.022 (sd 0.010, paired t = +4.68, df 4; p < 0.05 needs |t| > 2.78); test +0.007 (sd 0.024, paired t = +0.69, df 4; p < 0.05 needs |t| > 2.78)
+
+CONCLUSIONS
+  - Augmentation helps val consistently (+0.022, positive in all 5 folds, significant), but test gain is small and
+    not significant (+0.007). Keep it (cheap, never clearly hurts), but it is not a big lever.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_cv_aug_f<k>_<job>/stage1/ ; logs code/logs/zs_cv_aug_f<k>_<job>.out
+  Local copies of metrics: outputs/perun/v2_cv_aug_f*/stage1/metrics.json ; summary: python3 scripts/cv_summary.py

@@ -1,0 +1,68 @@
+ID:            LUS-023
+Date:          2026-11-01
+Task:          lung ultrasound, 9 classes: frame-level PRESENCE classification derived from segmentation (approach A)
+Server / job:  PERUN job 140423 (jobs_perun/presence_eval.slurm, vjepa_seg/presence_eval.py), 1x H200, 16 CPU, 64 GB,
+               time limit 1 h, runtime 14 min. Analysis on the Mac: scripts/presence_analysis.py.
+Status:        finished
+
+GOAL
+  Supervisor's task: turn segmentation into classification "is class X on this frame?", with a justified threshold
+  per class; main interest lung sliding present / absent, with a confusion matrix. No retraining: the 5 CV models of
+  LUS-022 (aug + LoRA) are reused.
+
+DATA
+  Data v2, 5-fold patient-level CV (splits/patient_v2_cv5_fold<k>.json). For each fold: val and test frames of that
+  fold, predicted by that fold's model. Test frames of the 5 folds are pooled (every annotated frame once,
+  out-of-fold): 9,133 frames. GT label of a class on a frame = the frame has a mask of that class (annotated frames
+  only, ~every 10th frame).
+
+METHOD
+  Score per frame and class: predicted area = pixels with prob > 0.5, in % of the 384x384 crop
+  (alternative score: maximum probability, reported for comparison).
+  Threshold per class and fold: maximum of Youden J (sensitivity + specificity - 1) on the fold's VAL frames,
+  applied unchanged to its TEST frames (no tuning on test).
+  Sliding confusion: two binary decisions -> 4 categories: present only / absent only / both (= lung point) / none.
+  Supervisor's overlap criterion: a GT-positive frame counts as found only if the prediction covers >= X % of the GT
+  mask (X = 1, 5, 10, 25, 50 %).
+
+RESULTS (test, 5 folds pooled; score = predicted area)
+  class                AUC    sens   spec   prec   F1     threshold (% of crop) median [range over folds]
+  lung                 0.962  0.931  0.972  0.853  0.890  0.038 [0.002-0.19]
+  spleen               0.893  0.822  0.949  0.603  0.696  0.029 [0.009-0.08]
+  liver                0.965  0.921  0.952  0.662  0.771  0.150 [0.011-1.59]
+  aline                0.788  0.618  0.939  0.629  0.623  0.002 [0.000-0.02]
+  bline                0.894  0.769  0.919  0.351  0.482  0.004 [0.001-0.58]
+  lung_atelectasis     0.939  0.850  0.958  0.467  0.602  0.166 [0.033-2.90]
+  lungslidingabsent    0.829  0.697  0.899  0.616  0.654  0.008 [0.002-0.33]
+  lungslidingpresent   0.897  0.902  0.801  0.893  0.897  0.168 [0.001-0.53]
+  pleural_effusion     0.919  0.798  0.995  0.880  0.837  0.120 [0.003-3.93]
+
+  Sliding confusion (rows GT, cols predicted; present / absent / both / none), accuracy 0.761:
+    present  4220   70  662  374
+    absent    187  768  167   20
+    both      266   85  182   50
+    none      285   15    1 1781
+
+  Fixed area threshold, same for all folds (sliding present | absent: sensitivity / specificity):
+    > 0      0.967/0.750 | 0.741/0.879        > 0.25  0.901/0.805 | 0.623/0.929
+    > 0.05   0.952/0.769 | 0.721/0.897        > 0.5   0.746/0.847 | 0.548/0.947
+    > 0.1    0.939/0.780 | 0.696/0.910        > 1.0   0.407/0.943 | 0.397/0.969
+  Overlap criterion (share of GT-positive frames found with coverage >= X): present 0.90 (1 %), 0.89 (5 %),
+  0.89 (10 %), 0.87 (25 %), 0.75 (50 %); absent 0.66, 0.64, 0.62, 0.58, 0.48.
+  Max-probability score: higher AUC (sliding present 0.903, absent 0.868; lung 0.987) but Youden thresholds jump
+  between 0.001 and 0.999 across folds -> area score is easier to justify.
+
+CONCLUSIONS
+  - Presence is much easier than pixel segmentation: AUC 0.79-0.97 per class while Dice is 0.32-0.67.
+  - The Youden optimum on val is flat and unstable across folds (small val sets); on pooled test the decision
+    barely changes between 0.05 and 0.25 % of the crop. A defensible single rule: "present if the predicted mask
+    covers > 0.1 % of the crop (~150 px, ~10 % of a typical sliding strip of ~1 %)".
+  - Sliding absent is the hard class (sensitivity ~0.70); most errors are absent -> "both" (lung point) and
+    present -> "both": the model often predicts both strips on the same frame.
+  - The supervisor's 5 % overlap criterion changes little (0.90 -> 0.89 present): when the model detects the strip
+    it is in the right place.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/presence/presence_lus022_140423.json ; log code/logs/zs_pres_140423.out
+  Local: outputs/perun/presence/presence_lus022_140423.json, outputs/perun/presence/lus022/presence_report.json,
+         outputs/perun/presence/lus022_maxprob/presence_report.json

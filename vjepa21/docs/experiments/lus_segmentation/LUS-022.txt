@@ -1,0 +1,51 @@
+ID:            LUS-022
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN jobs f0 131210, f1 131213, f2 131216, f3 131219, f4 131222; each 1x H200, 16 CPU, 64 GB; runtime ~1 h 55 min per fold (all 5 in parallel)
+Status:        finished
+
+GOAL
+  5-fold CV of augmentation + LoRA rank 8 (LUS-019 setup), compared fold by fold with LUS-020 and LUS-021.
+
+DATA
+  Data v2 (frames_label_v2.csv, 278 videos, 9,133 annotated frames). 5-fold patient-level CV:
+  splits/patient_v2_cv5_fold<k>.json (vjepa_seg/make_split.py --group_by subject --folds 5): 107 subject groups split into 5
+  class-stratified folds (~20% of frames each, every class in >= 3 groups per fold); run k: test = fold k,
+  val = fold k+1 (mod 5), train = other 3 folds (~60%). No subject/session crosses subsets; every video is in test exactly once.
+  Clip 32, 384 px, crop as LUS-009.
+
+MODEL
+  V-JEPA 2.1 ViT-B/16 384 (vjepa2_1_vitb_dist_vitG_384.pt, ema_encoder) + LoRA rank 8; DPT-lite decoder (3.44M), layers 2/5/8/11.
+
+TRAINING
+  As LUS-021 + --lora_rank 8 --backbone_lr 1e-4 (LoRA on qkv/proj of all 12 blocks, decoder lr 1e-3).
+  Model selection per fold: best val macro Dice (on that fold's val subset).
+
+RESULTS (best checkpoint of each fold)
+  Macro Dice (mean ± sd over 5 folds): val 0.511 ± 0.032 | test 0.488 ± 0.038
+  Test per-frame Dice 0.490 ± 0.015; macro IoU test 0.337 ± 0.028
+  Per fold test: [0.493, 0.458, 0.548, 0.486, 0.452]; val: [0.491, 0.565, 0.496, 0.489, 0.514]
+  Best epochs: [4, 5, 2, 8, 11]
+
+  Test Dice per class (mean ± sd over folds; per fold):
+  lung                 0.554 ± 0.070   [0.507, 0.607, 0.467, 0.637, 0.55]
+  spleen               0.393 ± 0.125   [0.269, 0.481, 0.562, 0.365, 0.29]
+  liver                0.631 ± 0.096   [0.717, 0.468, 0.645, 0.645, 0.681]
+  aline                0.324 ± 0.168   [0.426, 0.131, 0.558, 0.273, 0.233]
+  bline                0.350 ± 0.137   [0.395, 0.202, 0.548, 0.364, 0.243]
+  lung_atelectasis     0.407 ± 0.152   [0.545, 0.495, 0.324, 0.492, 0.18]
+  lungslidingabsent    0.481 ± 0.089   [0.594, 0.413, 0.557, 0.396, 0.446]
+  lungslidingpresent   0.669 ± 0.026   [0.681, 0.647, 0.64, 0.675, 0.703]
+  pleural_effusion     0.578 ± 0.171   [0.306, 0.682, 0.634, 0.527, 0.739]
+  Paired vs LUS-020: val +0.023 (sd 0.019, paired t = +2.74, df 4; p < 0.05 needs |t| > 2.78); test +0.010 (sd 0.014, paired t = +1.59, df 4; p < 0.05 needs |t| > 2.78)
+  Paired vs LUS-021: val +0.001 (sd 0.019, paired t = +0.13, df 4; p < 0.05 needs |t| > 2.78); test +0.002 (sd 0.029, paired t = +0.17, df 4; p < 0.05 needs |t| > 2.78)
+
+CONCLUSIONS
+  - vs baseline: test +0.010 (n.s.), val +0.023. vs aug alone: ~0 on both. LoRA adds nothing on top of augmentation
+    under CV, at 2x training time; the single-split gain of LUS-019 (+0.036 test) did not replicate.
+  - Per class vs baseline (test): liver +0.08, sliding absent +0.04, lung +0.03; B-lines -0.05, effusion -0.06.
+  - Best epochs are early (2-11): with LoRA the model peaks sooner; a shorter schedule would halve the cost.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_cv_auglora_f<k>_<job>/stage1/ ; logs code/logs/zs_cv_auglora_f<k>_<job>.out
+  Local copies of metrics: outputs/perun/v2_cv_auglora_f*/stage1/metrics.json ; summary: python3 scripts/cv_summary.py

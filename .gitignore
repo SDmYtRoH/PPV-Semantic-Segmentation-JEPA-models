@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.pt
+*.pth
+*.pth.tar
+vjepa21/third_party/
+vjepa21/runs/

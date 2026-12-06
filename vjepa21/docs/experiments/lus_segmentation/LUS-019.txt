@@ -1,0 +1,46 @@
+ID:            LUS-019
+Date:          2026-10-25
+Task:          lung ultrasound segmentation (LUS), 9 classes
+Server / job:  PERUN job 131207, 1x H200, 16 CPU, 64 GB, time limit 4 h, runtime ~2 h (~8 min/epoch)
+Status:        finished
+
+GOAL
+  Combine the two changes that helped val on the single v2 split: ultrasound augmentation (LUS-014) + LoRA rank 8 (LUS-016).
+
+DATA
+  Data v2 and split splits/patient_v2_70_15_15.json, exactly as LUS-012 (train 6350 / val 1410 / test 1373 frames).
+
+MODEL
+  V-JEPA 2.1 ViT-B/16 384 + LoRA rank 8 (alpha 8) on qkv/proj of all 12 blocks; DPT-lite decoder (3.44M). GPU memory 25 GB.
+
+TRAINING
+  As LUS-012 + --aug --lora_rank 8 --backbone_lr 1e-4 (decoder lr 1e-3, LoRA lr 1e-4); 15 epochs, batch 8, seed 0.
+  Model selection: best val macro Dice.
+
+RESULTS (best checkpoint)
+  Best epoch: 6 of 15
+  Macro Dice: val 0.564 | test 0.445   (macro IoU test 0.301, per-frame Dice test 0.487)
+
+  Test per class:
+  class                 Dice    pixel_P pixel_R found_in_GT_frames  FP_frames
+  lung                 0.509   0.428   0.627   1.000              47
+  spleen               0.312   0.743   0.197   0.636              24
+  liver                0.544   0.585   0.509   1.000              80
+  aline                0.160   0.335   0.105   0.625              141
+  bline                0.345   0.356   0.334   0.806              125
+  lung_atelectasis     0.451   0.533   0.391   0.970              85
+  lungslidingabsent    0.355   0.317   0.402   0.876              442
+  lungslidingpresent   0.608   0.743   0.515   0.949              169
+  pleural_effusion     0.725   0.612   0.890   0.942              142
+  Val per class: lung 0.599, spleen 0.619, liver 0.659, aline 0.474, bline 0.523, lung_atelectasis 0.484, lungslidingabsent 0.550, lungslidingpresent 0.637, pleural_effusion 0.535
+  Val curve: 0.301 0.393 0.512 0.517 0.542 0.531 0.564 0.532 0.545 0.527 0.549 0.562 0.550 0.555 0.554
+
+CONCLUSIONS
+  - Best single-split result on v2: val 0.564, test 0.445 (+0.036 vs LUS-012, above the +-0.01 seed noise). First run
+    that partly detects the unseen Sonoscape A-lines (test 0.16 vs 0.04), at the cost of more false-positive frames.
+  - BUT the 5-fold CV of the same setup (LUS-022) gives only +0.010 test vs baseline (n.s.): this single-split gain
+    does not generalise. Use the CV numbers (LUS-020..022) for conclusions.
+
+ARTIFACTS
+  PERUN /mnt/home/dmshke874/dp/zs_2026/outputs/v2_c32_aug_lora8_131207/stage1/ ; log code/logs/zs_v2_c32_auglora_131207.out
+  Local copy of metrics: outputs/perun/v2_c32_aug_lora8_131207/stage1/metrics.json
