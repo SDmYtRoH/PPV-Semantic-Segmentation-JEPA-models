@@ -120,7 +120,7 @@ Riadky = anotácia, stĺpce = predikcia, % z riadku.
 | SLURM skripty (PERUN) | `jobs_perun/train_v2.slurm`, `jobs_perun/train_cls.slurm` |
 | denník všetkých experimentov | `docs/EXPERIMENTS.md`, `docs/experiments/lus_segmentation/LUS-0xx.txt` |
 
-**Váhy a vizualizácie:** Synology, priečinok `DmytroSholtys_JEPA2_1/`.
+**Váhy a vizualizácie:** Synology `synology.cit.fei.tuke.sk` (File Station), priečinok `/datasets/APVV_Lung/DmytroSholtys_JEPA2_1/`.
 
 | Priečinok | Obsah |
 |---|---|
